@@ -17,12 +17,51 @@
 
 同一重编二进制还通过了 130K 和 260K 的 L20 尾块逐位校验，实测回执在 `test/evidence/verify-tails/`。
 
-## 文件
+## 仓库结构
 
-- `kernel/` 包含唯一一套融合核、依赖头文件和 Makefile。核心入口为 `routed_moe`、`prepare_moe` 与 `launch_moe`。
-- `api/` 包含 SGLang EP 缓冲区接入示例、C ABI 与 Triton 输入准备示例。
-- `test/` 包含八卡回放、汇总程序、资产索引及重新编译后的实测回执。
-- `real-ep8-assets.tar` 单独交付，大小约 34.41 GB，包含两档输入各自的首块、中块、尾块、服务采集输出、对应层的权重及 P3/F1 参考文件。解压后是 `assets/`。测试可在一台八卡机器离线运行。
+```text
+MegaMOE-HCU/
+├── kernel/
+│   ├── mega.hip                  # HIP 编译入口。定义 Args、routed_moe 和宿主侧启动接口
+│   ├── tiles.hpp                 # 路由专家的 W4A8 分块投影、SwiGLU、量化和 Down 直接回写
+│   ├── shared_expert.hpp         # 共享专家的 W8A8 投影、激活和中间张量布局
+│   ├── w4a8_intrinsics.h         # gfx936 加载、矩阵指令、等待和数值转换辅助代码
+│   └── Makefile                  # 用 hipcc 编译 mega.hip 及其头文件，生成 mega.so
+├── api/
+│   ├── README.md                 # SGLang EP8 接入步骤及工作区要求
+│   ├── sglang_example.py         # ctypes 参数绑定、共享权重排布和融合核启动示例
+│   └── input_prefix.py           # 核外 Triton 输入准备，量化并直写 EP 缓冲
+├── test/
+│   ├── README.md                 # 六个真实窗口、正确性检查和计时口径
+│   ├── replay.py                 # 八卡回放，对照 P3/F1，检查正确性并采集 GPU event
+│   ├── summarize.py              # 汇总各 rank 耗时、配对差和正确性结果
+│   ├── asset-archive.json        # 独立数据包的大小、SHA-256 和窗口列表
+│   ├── asset-manifest.json       # 数据包内部文件的索引与 SHA-256
+│   ├── selected-build.json       # 留用候选的源码、二进制哈希和筛选结果
+│   ├── api-example-check.json    # 共享权重排布对照和 Args 二进制结构校验
+│   └── evidence/
+│       ├── verify-release/       # 两个 L10 主对照的运行参数、逐 rank 结果和汇总
+│       └── verify-tails/         # 两个 L20 尾块的运行参数和正确性汇总
+├── README.md                     # 仓库说明、实测对照和复现命令
+├── SHA256SUMS                    # 发布文件的校验清单
+├── real-ep8-assets.tar.sha256    # 独立真实数据包的校验值
+├── W4A8_ORIGIN.md                # W4A8 代码来源和适配说明
+├── LICENSES/                     # 第三方许可文本
+├── .gitattributes                # 源文件换行与 Git 文本属性
+└── .gitignore                    # 忽略本地数据、运行结果和编译产物
+```
+
+`real-ep8-assets.tar` 约 34.41 GB，由交付方单独提供。解压得到 `assets/`，包括两档输入的首块、中块、尾块，以及服务采集输出、对应层的权重和 P3/F1 参考组件。`kernel/mega.so` 由本地编译生成，回放结果写到 `--out` 指定的目录。
+
+## 一次 MoE 调用启动几个 GPU kernel
+
+**融合主体在每个 rank 上只启动一次 `routed_moe<3>`。** EP8 一次调用中，8 个 rank 在各自的卡上各提交一次融合主体，共 8 次 GPU dispatch。每次 dispatch 包含多个协作线程块。
+
+- **编译时**，`Makefile` 只把 `mega.hip` 作为编译入口。`mega.hip` 通过 `#include` 引入专家实现，`tiles.hpp` 再引入 `w4a8_intrinsics.h`。这些文件一起编译进 `mega.so`。
+- **启动时**，宿主侧 `prepare_moe()` 查询协作启动能力和资源上限，`launch_moe()` 通过一次 `hipLaunchCooperativeKernel` 提交 `routed_moe<3>`。`gate_tile()`、`down_tile()`、`shared_projection()`、`combine()` 等设备函数在同一个 GPU 网格内执行。即便设备函数没有被内联，调用它也不会新增一次 kernel launch。
+- **核内执行时**，主体按已准备的 Top-K ID 组批，从 peer 缓冲读取激活，执行 W4A8 路由专家的 Gate/Up、SwiGLU 和 Down，直接把 Down 结果写回来源 rank。各卡发出自己的回写通知后即可执行 W8A8 共享专家，再等待其他 rank 的回写通知，最后有序加权合并并输出 BF16。`grid.sync()` 同步本卡的协作线程块，跨卡通过 peer 内存和通知信号协调。
+- **核外**，Router 和 Top-K 已经完成。真实数据回放的候选 B 每 rank 先启动一次 Triton `_produce_ep`，完成量化、物理 ID 映射并写入 EP 缓冲，随后启动一次融合主体。性能表中的「完整融合 B」计入这两段，「B 的单个融合核」只计入 `routed_moe<3>`。
+- **初始化时**，`initialize_exact_bf16_silu()` 另外启动 `populate_silu_bf16` 生成查表数据。它在 worker 初始化阶段执行，位于逐次 MoE 调用和上述计时窗口之外。
 
 ## 编译并运行
 
