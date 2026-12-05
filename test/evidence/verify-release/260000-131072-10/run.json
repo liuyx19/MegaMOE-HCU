@@ -1,0 +1,35 @@
+{
+  "torch": "2.11.0",
+  "hip": "6.3.26113",
+  "groups": 5,
+  "case": "260000:131072:10",
+  "packages": {
+    "sglang": "0.5.18+dtk2604.torch2110.2611121419.g151923.dpsk",
+    "megamoe": "0.1+dtk2604.torch2110.2611031637.g91cdff.dpsk",
+    "deepgemm": "2.1.0+dtk2604.torch2110.2611101422.g075573",
+    "lightop": "0.6.0+dtk2604.torch2110.2611101242.g227573",
+    "triton": "3.6.0+dtk2604.torch2110.2610090932.g328354"
+  },
+  "capture": "capture-2bf7f33ae7",
+  "capture_digest": "5d22868c350979834d67a7f370fbb3c13df1f60e644097b975c1f35cbac05454",
+  "candidates": {
+    "release": [
+      "kernel/mega.so",
+      "e5c5f0abadaaf0588e3c5f89fe537a10e1350668ac77875b90e6114181e1b8a8"
+    ]
+  },
+  "required_devices": [
+    "gfx936",
+    "gfx936",
+    "gfx936",
+    "gfx936",
+    "gfx936",
+    "gfx936",
+    "gfx936",
+    "gfx936"
+  ],
+  "protocol": "current",
+  "diagnostic_arms": [
+    "FUSED-STAGED"
+  ]
+}

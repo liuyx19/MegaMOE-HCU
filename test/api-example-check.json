@@ -1,0 +1,14 @@
+{
+  "gate": {
+    "exact": true,
+    "bytes": 23592960
+  },
+  "down": {
+    "exact": true,
+    "bytes": 11796480
+  },
+  "args_abi": {
+    "bytes": 344,
+    "ticks_offset": 240
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "build": "full-build-c96025723567",
+  "kernel_bundle_sha256": "c96025723567bc40806c713468b288b3a38f9fee91f3af0056f2bca7ea274933",
+  "original_binary_sha256": "e5c5f0abadaaf0588e3c5f89fe537a10e1350668ac77875b90e6114181e1b8a8",
+  "rebuilt_binary_sha256": "e5c5f0abadaaf0588e3c5f89fe537a10e1350668ac77875b90e6114181e1b8a8",
+  "source_files": {
+    "tiles.hpp": "8ec4a9882148289c6051626e235235d6ec4a1d072b9f009a9f4ef74d9765e342",
+    "w4a8_intrinsics.h": "aa7d5df74b130becc87e5536778dd6a10e27ca3828d2a08f4565c957f615b481",
+    "mega.hip": "15fca548f243cc8cb6f272a7cf13d7e5b45c642a4f4ffd6de26e6821af3bbb84",
+    "shared_expert.hpp": "46eb6f30cf3de4e758f49f5804901786a62e4d87d9fbd884a6bbf52641100931"
+  },
+  "screen": {
+    "finalists": 4,
+    "windows": [
+      "130000:65536:10",
+      "260000:131072:10"
+    ],
+    "criterion": "arithmetic mean of the two medians of complete EP8 MoE",
+    "selected_median_ms": [
+      8.542553901672363,
+      8.66463565826416
+    ],
+    "selected_mean_ms": 8.603594779968262,
+    "rank_two_gap_ms": 0.09879922866821289
+  }
+}

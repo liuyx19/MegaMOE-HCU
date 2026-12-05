@@ -1,0 +1,5 @@
+kernel/*.hip -text
+kernel/*.hpp -text
+kernel/*.h -text
+*.py text eol=lf
+kernel/Makefile text eol=lf

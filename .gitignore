@@ -1,0 +1,5 @@
+assets/
+runs/
+*.so
+__pycache__/
+*.pyc
