@@ -1,0 +1,11 @@
+{
+  "version": "S4b",
+  "plan_sha256": "d05335ee9cc5911c9484bce7625f894bd0df30e1b85bcccb244b4987e9db80e4",
+  "kernel_sha256": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+  "cases": 18,
+  "snapshots": 43,
+  "standalone_sif_snapshots": 3,
+  "dataset_directory": "/path/to/s4b-capture/cases",
+  "index_file": "case-index.json",
+  "image": "/path/to/gfx936-dtk.sif"
+}

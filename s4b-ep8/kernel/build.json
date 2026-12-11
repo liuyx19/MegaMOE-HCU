@@ -1,0 +1,7 @@
+{
+  "library": "kernel/mega.so",
+  "sha256": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+  "hsaco": "58cb7e9a5c08cf40e3785e1734bac9a2b8ad92ede9d6aad3327c8affd06ff873",
+  "source": "kernel/mega.hip",
+  "source_sha256": "605b4552a6eaddd26e09da4fe85764cd5b2274103f8cd0b7ee4ec3fff0b80720"
+}

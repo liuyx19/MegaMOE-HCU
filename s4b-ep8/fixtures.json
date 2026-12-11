@@ -1,0 +1,204 @@
+{
+  "version": "gfx936-prefill-ttft-v1",
+  "warmup": 8,
+  "measured": 16,
+  "statistic": "median",
+  "output_tokens": 16,
+  "cold_cache": true,
+  "fixtures": {
+    "130000-8": {
+      "file": "130000-8.json.gz",
+      "length": 130000,
+      "index": 8,
+      "request_sha256": "9391a1735e2de94f3d2265607365473b1d50afd1b7ff52eb50676b6eb1d25714",
+      "ids_sha256": "aae0b172a67df128189f94280a53a0ab2c2ddedb1493e7f6f126acc9212b8a2f"
+    },
+    "260000-8": {
+      "file": "260000-8.json.gz",
+      "length": 260000,
+      "index": 8,
+      "request_sha256": "5878d5d3bbdd75b27a51803eda9fce2d5e9562406ebc2808fe52a9993067d5b4",
+      "ids_sha256": "005f58f25435c34d7913c37e2a29cf9805612537dbdc30ed4d1b6623614c7f36"
+    },
+    "4096-8": {
+      "file": "4096-8.json.gz",
+      "length": 4096,
+      "index": 8,
+      "request_sha256": "68789f401bcadf29a106cb551982e2c5ddb1a772b5d426eb315dc42dd3521e71",
+      "ids_sha256": "d0598001a7de58779d21106cf53088a11ba20905ea372b2df5ff281ecacf7745"
+    },
+    "8192-8": {
+      "file": "8192-8.json.gz",
+      "length": 8192,
+      "index": 8,
+      "request_sha256": "0bc8e18504bb5ee247734380eaa520ecd9eb63b3bd98871dadcaa5d26d98c204",
+      "ids_sha256": "8a7815f3a1a59166824ea4dfaa6adc2ff0c07edd3baa8d24bfb899bef2c0ac02"
+    },
+    "16384-8": {
+      "file": "16384-8.json.gz",
+      "length": 16384,
+      "index": 8,
+      "request_sha256": "b55c1468a5a85be7c26ccce45da77d2c9bca189047c6d4770e3fb73b9ce3de67",
+      "ids_sha256": "8f2e3795dfd1c5ef339f1b36736ada8a419c6cb1ad2efbfa82b9aa7345ff91b4"
+    },
+    "32768-8": {
+      "file": "32768-8.json.gz",
+      "length": 32768,
+      "index": 8,
+      "request_sha256": "f919ebc23684c57eef6bf2aceb58c6b259c7ab2debe3cb68b0cf823201a7fad0",
+      "ids_sha256": "01cc45dbade4284bc28610dbec65bb52de20c9b07ce66ae1e537c47a6980fa30"
+    },
+    "65536-8": {
+      "file": "65536-8.json.gz",
+      "length": 65536,
+      "index": 8,
+      "request_sha256": "2223a5079acb58187c2a9a5c6a9c52e917e014f3f153d507eab3952ca5ce6397",
+      "ids_sha256": "69807db7cbafdecff1563d4133235fc168973f6a0a6b78d76cf86ba5274c18d7"
+    },
+    "131072-8": {
+      "file": "131072-8.json.gz",
+      "length": 131072,
+      "index": 8,
+      "request_sha256": "ebed7918767352b08e57a5aa4718f79289348b0198d9fa728092ec68e3ceb616",
+      "ids_sha256": "fba44389ce22902ed8df9f648b613a70969ce45c6443ff6eb746b83e0ddc79f4"
+    },
+    "262144-8": {
+      "file": "262144-8.json.gz",
+      "length": 262144,
+      "index": 8,
+      "request_sha256": "b2f086cbb022f24c8452a927f34b8d2cd848db0e80326daefc6429152f0ca280",
+      "ids_sha256": "1b1eecf3e7a77af2119cc045046a15fade500463de6ffc88e8450ac647b2be37"
+    },
+    "524288-8": {
+      "file": "524288-8.json.gz",
+      "length": 524288,
+      "index": 8,
+      "request_sha256": "5d93dd2675361dfeaa45b96168e8b38ae7b59284a8fa67328f6e494dc4a5f3e1",
+      "ids_sha256": "0087729f5bc6b2dd47fba2c66208cafdae293aa3659716024cec282fa8241dfd"
+    },
+    "4099-8": {
+      "file": "4099-8.json.gz",
+      "length": 4099,
+      "index": 8,
+      "request_sha256": "c04c6d5718dc5c1deea09fa3857f8f81eb5b4bc818b044a54f0d02aec31317f9",
+      "ids_sha256": "a4c6c24563895585956170ad73c9058983bd18a1f231143bb07071a7e8fa09a8"
+    },
+    "32769-8": {
+      "file": "32769-8.json.gz",
+      "length": 32769,
+      "index": 8,
+      "request_sha256": "4f3663e4b6eef50cf03066d62a74de69634122b61ba382aba9fb1130c917b3f2",
+      "ids_sha256": "10e12059bb946e57258ed3fd2771fb3791f6573ecbfe9d15cfcc2fb0a91c04f9"
+    },
+    "65539-8": {
+      "file": "65539-8.json.gz",
+      "length": 65539,
+      "index": 8,
+      "request_sha256": "3c548eec9456176d6e7e3fde12446e171c1bed1d048a2f2512b697e8d346404d",
+      "ids_sha256": "79b9005a5f88d3ca4447b990d625c3ffbba2852726b3e9147165bb08c4452ba8"
+    },
+    "262147-8": {
+      "file": "262147-8.json.gz",
+      "length": 262147,
+      "index": 8,
+      "request_sha256": "121aba8cd21e707c4a81bb521e3cbdfd241e4fd352e38e9ff181326973270def",
+      "ids_sha256": "4604cda09f14ad210ae2866f395c20cd0096774a46ed9cddff5eb9cb4b7aad11"
+    },
+    "4096-9": {
+      "file": "4096-9.json.gz",
+      "length": 4096,
+      "index": 9,
+      "request_sha256": "04b1b418e35c8460e1f484ca7a8f622b5f692a0f3140b276ad1f59e3eae12353",
+      "ids_sha256": "c49fe3bfb6c8c2704be6e137c47a01f99825d04c2d7873334bbf1940e97d92c0"
+    },
+    "8193-9": {
+      "file": "8193-9.json.gz",
+      "length": 8193,
+      "index": 9,
+      "request_sha256": "832ddbcefb0d2108f31b7f8f37c31e79634c0caf655d86409990df902cd056e4",
+      "ids_sha256": "213adc8c6cc962225885c50777f7684ad9326f22e7dfeaf3631d68f7c88b38b8"
+    },
+    "16385-10": {
+      "file": "16385-10.json.gz",
+      "length": 16385,
+      "index": 10,
+      "request_sha256": "209ad3a7b9b5ab361f66d76ba4dd3d2d24506dc37233f65f575fb3cb6f84709a",
+      "ids_sha256": "86b017b676056c9427d344f0f6e41d1d5c67a33b03582bd1759844dd1af851c1"
+    },
+    "65536-9": {
+      "file": "65536-9.json.gz",
+      "length": 65536,
+      "index": 9,
+      "request_sha256": "7d3aabb97f8c422a84f27cca4e3ae943e162eac7e386bab755c02b4bf0b1419f",
+      "ids_sha256": "8b5739e35b6580a33b28f1c42abc4618a5e7d95b2de5d1bc9895bba28d8e3bd6"
+    },
+    "524288-9": {
+      "file": "524288-9.json.gz",
+      "length": 524288,
+      "index": 9,
+      "request_sha256": "0d0cb5b4c116a6a988ecc49cabbdfced37f315b0999a653b621546ba0dcb3b71",
+      "ids_sha256": "73f64941d79e7914d275e7b4bbcc714839a1cba0919f7325e9cb809937561a09"
+    }
+  },
+  "cases": {
+    "regression-130000": [
+      "130000-8"
+    ],
+    "regression-260000": [
+      "260000-8"
+    ],
+    "single-4k": [
+      "4096-8"
+    ],
+    "single-8k": [
+      "8192-8"
+    ],
+    "single-16k": [
+      "16384-8"
+    ],
+    "single-32k": [
+      "32768-8"
+    ],
+    "single-64k": [
+      "65536-8"
+    ],
+    "single-128k": [
+      "131072-8"
+    ],
+    "single-256k": [
+      "262144-8"
+    ],
+    "single-512k": [
+      "524288-8"
+    ],
+    "odd-4099": [
+      "4099-8"
+    ],
+    "odd-32769": [
+      "32769-8"
+    ],
+    "odd-65539": [
+      "65539-8"
+    ],
+    "odd-262147": [
+      "262147-8"
+    ],
+    "equal-2x4k": [
+      "4096-8",
+      "4096-9"
+    ],
+    "ragged-3": [
+      "4099-8",
+      "8193-9",
+      "16385-10"
+    ],
+    "mixed-4k-64k": [
+      "4096-8",
+      "65536-9"
+    ],
+    "mixed-4k-512k": [
+      "4096-8",
+      "524288-9"
+    ]
+  }
+}

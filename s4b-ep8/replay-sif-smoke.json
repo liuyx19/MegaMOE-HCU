@@ -1,0 +1,5048 @@
+{
+  "single-4k/call-0000-L10": {
+    "library_sha256": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+    "median_max_rank_ms": 1.9915995001792908,
+    "rank_ms": [
+      1.8459184765815735,
+      1.8524789810180664,
+      1.8343985080718994,
+      1.8551980257034302,
+      1.839838981628418,
+      1.8459979891777039,
+      1.845359981060028,
+      1.9915995001792908
+    ],
+    "ranks": [
+      {
+        "rank": 0,
+        "layer": 10,
+        "rows": 512,
+        "padded": 3200,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17012097024,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.398237943649292,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.8187199831008911,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.621279001235962,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.8481580018997192,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.8852800130844116,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.8870389461517334,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.8188790082931519,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.7884780168533325,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.9059200286865234,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 1.871840000152588,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.8575990200042725,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.8175979852676392,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.807839035987854,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.9086389541625977,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.8563200235366821,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.8190380334854126,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.8041590452194214,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.792639970779419,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.7847989797592163,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.8553580045700073,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.9284800291061401,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.8614389896392822,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.8364789485931396,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.754080057144165,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 1,
+        "layer": 10,
+        "rows": 512,
+        "padded": 2880,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.39471697807312,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.83535897731781,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.8406389951705933,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.8143969774246216,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.8857589960098267,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.8899190425872803,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.865278959274292,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.8427170515060425,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.951678991317749,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 1.8892790079116821,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.8563189506530762,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.847836971282959,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.8747190237045288,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.9268779754638672,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.886078953742981,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.7918369770050049,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.847519040107727,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.7878390550613403,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.8486390113830566,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.7235180139541626,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.8627179861068726,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.8697589635849,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.8198390007019043,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.7604800462722778,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "layer": 10,
+        "rows": 512,
+        "padded": 3840,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.3827168941497803,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.795678973197937,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.8316789865493774,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.8390369415283203,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.9055989980697632,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.8767989873886108,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.779358983039856,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.8095970153808594,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.8595190048217773,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 1.8761579990386963,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.8414390087127686,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.7980769872665405,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.835839033126831,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.9249589443206787,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.8903989791870117,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.8251169919967651,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.8329579830169678,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.816478967666626,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.8030389547348022,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.8393570184707642,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.7993589639663696,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.8879990577697754,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.828639030456543,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.743839979171753,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "layer": 10,
+        "rows": 512,
+        "padded": 3776,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.4015960693359375,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.844957947731018,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.8131190538406372,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.8191970586776733,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.854557991027832,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.7807990312576294,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.8367990255355835,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.7758369445800781,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.944957971572876,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 1.8945579528808594,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.8462380170822144,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.8724770545959473,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.845438003540039,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.9151990413665771,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.8988779783248901,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.8659169673919678,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.7983980178833008,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.8175979852676392,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.8235180377960205,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.8603169918060303,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.85007905960083,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.8710379600524902,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.7583980560302734,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.8233590126037598,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "layer": 10,
+        "rows": 512,
+        "padded": 3840,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.3971168994903564,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.834879994392395,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.8711990118026733,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.859678030014038,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.897758960723877,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.9143990278244019,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.8454389572143555,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.8070379495620728,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.9217599630355835,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 1.8665590286254883,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.8084789514541626,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.7643179893493652,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.8068790435791016,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.919198989868164,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.8510390520095825,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.7939180135726929,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.832798957824707,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.7963190078735352,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.7963190078735352,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.856637954711914,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.92159903049469,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.8881590366363525,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.846879005432129,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.800320029258728,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "layer": 10,
+        "rows": 512,
+        "padded": 2624,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.399677038192749,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.8291189670562744,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.854079008102417,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.7982369661331177,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.8883190155029297,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.9051189422607422,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.8695989847183228,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.843196988105774,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.9611190557479858,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 1.917119026184082,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.8593590259552002,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.8470369577407837,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.8675190210342407,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.9155189990997314,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.8273589611053467,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.8023970127105713,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.840319037437439,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.8015990257263184,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.844959020614624,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.8118369579315186,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.8486390113830566,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.851999044418335,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.8113579750061035,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.7598390579223633,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "layer": 10,
+        "rows": 512,
+        "padded": 3712,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.3977599143981934,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.7961599826812744,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.8572800159454346,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.8464000225067139,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.909440040588379,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.8832000494003296,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.788159966468811,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.8041599988937378,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.9380799531936646,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 1.9195200204849243,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.860159993171692,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.7950400114059448,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.8478399515151978,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.9267200231552124,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.9169600009918213,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.8428800106048584,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.8403199911117554,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.7955199480056763,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.7780799865722656,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.8659199476242065,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.8955199718475342,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.819200038909912,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.7968000173568726,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.7996799945831299,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "layer": 10,
+        "rows": 512,
+        "padded": 5376,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17234395136,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.5625579357147217,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.990718960762024,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.9951989650726318,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.9859180450439453,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 2.003519058227539,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.9924789667129517,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.9868799448013306,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.9873579740524292,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 2.0129590034484863,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 1.993280053138733,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.9983999729156494,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 2.011038064956665,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.976958990097046,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.9991990327835083,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.9899189472198486,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.9934380054473877,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.988798975944519,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.9782390594482422,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.977599024772644,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 2.0137579441070557,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.9843189716339111,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 2.011039972305298,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.9871989488601685,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.9828799962997437,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      }
+    ],
+    "warmup": 8,
+    "measured": 16
+  },
+  "single-4k/call-0000-L01": {
+    "library_sha256": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+    "median_max_rank_ms": 2.0860800743103027,
+    "rank_ms": [
+      1.992399513721466,
+      2.01111900806427,
+      1.9995190501213074,
+      2.0613574981689453,
+      2.0060789585113525,
+      2.035757541656494,
+      2.0860800743103027,
+      2.068639039993286
+    ],
+    "ranks": [
+      {
+        "rank": 0,
+        "layer": 1,
+        "rows": 512,
+        "padded": 3136,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17012097024,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.4300780296325684,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.9548799991607666,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.853279948234558,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.8801579475402832,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 2.0134389400482178,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.9433590173721313,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 2.0579190254211426,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.8955179452896118,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 2.0180790424346924,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 1.8883190155029297,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 2.0196800231933594,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.7075179815292358,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 2.1603200435638428,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.996319055557251,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.9639999866485596,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.9387179613113403,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.921118974685669,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.9646400213241577,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 2.0375990867614746,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.9979180097579956,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.9884799718856812,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 2.0009589195251465,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 2.034878969192505,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.9503979682922363,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 1,
+        "layer": 1,
+        "rows": 512,
+        "padded": 3712,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.4782369136810303,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.9455989599227905,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.924159049987793,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.8865569829940796,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.9078389406204224,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 2.009438991546631,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 2.010077953338623,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.9415969848632812,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.9715189933776855,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 1.9574389457702637,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 2.021759033203125,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 2.0260770320892334,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 2.228637933731079,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.9809590578079224,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 2.000478982925415,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.9177570343017578,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.921759009361267,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.856958031654358,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 2.088798999786377,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 2.0790369510650635,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 2.028317928314209,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 2.0446391105651855,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 2.038558006286621,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.8806370496749878,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "layer": 1,
+        "rows": 512,
+        "padded": 4736,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.4623970985412598,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.9137589931488037,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.9275189638137817,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.912956953048706,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.9897589683532715,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.9259190559387207,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 2.0599989891052246,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.8883169889450073,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 2.007678985595703,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 1.926239013671875,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 2.001599073410034,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 2.0025579929351807,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 2.150718927383423,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.972959041595459,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.9974390268325806,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.9196770191192627,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.9187190532684326,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.9831990003585815,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 2.0599989891052246,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 2.0071969032287598,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 2.0134389400482178,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.9967989921569824,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 2.0702390670776367,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.9239970445632935,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "layer": 1,
+        "rows": 512,
+        "padded": 5440,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.58815598487854,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 2.0443179607391357,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 2.0643179416656494,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 2.0404770374298096,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 2.0559980869293213,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 2.05663800239563,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 2.068319082260132,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 2.03279709815979,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 2.0614380836486816,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 2.052638053894043,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 2.0542380809783936,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 2.1950368881225586,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 2.1542389392852783,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 2.0742380619049072,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 2.075998067855835,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 2.041757106781006,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 2.0438380241394043,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 2.0631980895996094,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 2.0619189739227295,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 2.061276912689209,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 2.060797929763794,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 2.075998067855835,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 2.0591979026794434,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 2.0423970222473145,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "layer": 1,
+        "rows": 512,
+        "padded": 5056,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.440316915512085,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.9497590065002441,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.911998987197876,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.9062379598617554,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 2.012479066848755,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.9041600227355957,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 2.0580790042877197,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.8775980472564697,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 2.025599956512451,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 1.9060800075531006,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 2.019519090652466,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.896798014640808,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 2.236159086227417,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 2.0132789611816406,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 2.018878936767578,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.9324779510498047,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.9164789915084839,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.9751989841461182,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 2.0110390186309814,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 2.066878080368042,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 2.0011188983917236,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.935359001159668,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 2.0449600219726562,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.956637978553772,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "layer": 1,
+        "rows": 512,
+        "padded": 5184,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.5475170612335205,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 2.0358378887176514,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 2.0244789123535156,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 2.0182371139526367,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 2.010719060897827,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 2.045758008956909,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 2.020638942718506,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 2.040956974029541,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 2.040958881378174,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 2.024959087371826,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 2.0255990028381348,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 2.0820770263671875,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 2.2014389038085938,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 2.0350379943847656,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 2.040158987045288,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 2.0364770889282227,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 2.012479066848755,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 2.0249578952789307,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 2.0435190200805664,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 2.0900769233703613,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 2.030397891998291,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 2.039357900619507,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 2.0214390754699707,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 2.0241570472717285,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "layer": 1,
+        "rows": 512,
+        "padded": 5248,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.5968000888824463,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 2.0849609375,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 2.0646400451660156,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 2.0665600299835205,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 2.075040102005005,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 2.0756800174713135,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 2.08735990524292,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 2.0748798847198486,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 2.072000026702881,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 2.0703999996185303,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 2.097759962081909,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 2.095679998397827,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 2.135040044784546,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 2.084320068359375,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 2.0766398906707764,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 2.0860800743103027,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 2.0739200115203857,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 2.0860800743103027,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 2.088479995727539,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 2.112639904022217,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 2.106879949569702,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 2.08240008354187,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 2.0747199058532715,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 2.088479995727539,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "layer": 1,
+        "rows": 512,
+        "padded": 5312,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17234395136,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.586077928543091,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 2.047358989715576,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 2.039680004119873,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 2.0479979515075684,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 2.05535888671875,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 2.0921590328216553,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 2.0615999698638916,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 2.058717966079712,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 2.0804789066314697,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 2.061279058456421,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 2.0659189224243164,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 2.19199800491333,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 2.0852789878845215,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 2.0705599784851074,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 2.0788800716400146,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 2.066718101501465,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 2.0655999183654785,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 2.0734400749206543,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 2.078558921813965,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 2.0707180500030518,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 2.0449600219726562,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 2.060318946838379,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 2.059359073638916,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 2.0641579627990723,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      }
+    ],
+    "warmup": 8,
+    "measured": 16
+  },
+  "single-4k/call-0000-L19": {
+    "library_sha256": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+    "median_max_rank_ms": 1.7895990014076233,
+    "rank_ms": [
+      1.7115190029144287,
+      1.7438389658927917,
+      1.7273585200309753,
+      1.728479027748108,
+      1.7445589900016785,
+      1.7813569903373718,
+      1.7148799896240234,
+      1.719519019126892
+    ],
+    "ranks": [
+      {
+        "rank": 0,
+        "layer": 19,
+        "rows": 512,
+        "padded": 3136,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17012097024,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.7460780143737793,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.7825599908828735,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.7835190296173096,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.663998007774353,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.8358399868011475,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.6828789710998535,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.649919033050537,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.5868779420852661,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.7710399627685547,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 2.1003189086914062,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.7244789600372314,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.8521579504013062,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.8711990118026733,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.9438400268554688,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.698559045791626,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.6515179872512817,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.648959994316101,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.6832000017166138,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.5839999914169312,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.6244779825210571,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.592960000038147,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.7990399599075317,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.6662399768829346,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.7443180084228516,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 1,
+        "layer": 19,
+        "rows": 512,
+        "padded": 4672,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.8027169704437256,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.8793580532073975,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.7500790357589722,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.7289570569992065,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 2.0071990489959717,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.7452789545059204,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.747359037399292,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.715837001800537,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.7387189865112305,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 1.7705589532852173,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.748958945274353,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.9065569639205933,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.895678997039795,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.9150389432907104,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.7387189865112305,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.7342380285263062,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.735198974609375,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.7590399980545044,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.7361600399017334,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.7327970266342163,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.7241590023040771,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.76767897605896,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.7249590158462524,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.7646379470825195,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "layer": 19,
+        "rows": 512,
+        "padded": 4608,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.725756883621216,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.8391989469528198,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.8081589937210083,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.708158016204834,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.8446389436721802,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.6982389688491821,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.7115190029144287,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.7134380340576172,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.8385590314865112,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 2.0833580493927,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.7731189727783203,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.8883169889450073,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.7033590078353882,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.9103989601135254,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.7196789979934692,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.743196964263916,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.7012790441513062,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.7041590213775635,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.7107189893722534,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.7099180221557617,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.6979190111160278,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.7735990285873413,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.6971189975738525,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.7350380420684814,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "layer": 19,
+        "rows": 512,
+        "padded": 3904,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.8795158863067627,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.833277940750122,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.803199052810669,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.681117057800293,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.8801590204238892,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.6790380477905273,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.6407990455627441,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.648157000541687,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.8417580127716064,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 2.0867180824279785,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.639997959136963,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.9051170349121094,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.8780779838562012,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.8855990171432495,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.586879014968872,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.7358369827270508,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.7347190380096436,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.7222390174865723,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.6007989645004272,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.6129570007324219,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.642238974571228,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.7470389604568481,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.6251189708709717,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.708636999130249,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "layer": 19,
+        "rows": 512,
+        "padded": 4608,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.830717086791992,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 2.002558946609497,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.7871990203857422,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.7246379852294922,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.8089590072631836,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.7548789978027344,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.7251189947128296,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.716797947883606,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.7441589832305908,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 2.105278968811035,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.7919989824295044,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.8489580154418945,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.8729599714279175,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.944638967514038,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.7391999959945679,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.7212779521942139,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.7675189971923828,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.7449589967727661,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.7313590049743652,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.7249579429626465,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.7257590293884277,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.8171199560165405,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.7332799434661865,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.731037974357605,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "layer": 19,
+        "rows": 512,
+        "padded": 4864,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.794076919555664,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.877437949180603,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.8108789920806885,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.7865569591522217,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.8020780086517334,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.763198971748352,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.7790390253067017,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.7699170112609863,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.7945590019226074,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 1.777279019355774,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.7771190404891968,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.9147169589996338,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.893118977546692,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 2.064639091491699,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.7871990203857422,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.7759970426559448,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.7923190593719482,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.775197982788086,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.7750389575958252,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.7814370393753052,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.7671979665756226,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.800158977508545,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.7734390497207642,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.7812769412994385,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "layer": 19,
+        "rows": 512,
+        "padded": 4480,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17033068544,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.6822400093078613,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.835360050201416,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.7039999961853027,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.6892800331115723,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.842079997062683,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.6836800575256348,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.7155200242996216,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.6891200542449951,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.8422399759292603,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 2.073280096054077,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.756160020828247,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.8966399431228638,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.8521599769592285,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.9032000303268433,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.6915199756622314,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.6798399686813354,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.7097599506378174,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.7163200378417969,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.687999963760376,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.6777600049972534,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.6932799816131592,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.7630399465560913,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.675840973854065,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.71343994140625,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "layer": 19,
+        "rows": 512,
+        "padded": 4480,
+        "kernel": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+        "memory": {
+          "free_bytes": 17234395136,
+          "fixed_budget_bytes": 2071754416,
+          "full_view_bytes": 2517454220,
+          "private_view_bytes": 2517454220,
+          "layout": "production-view-extents"
+        },
+        "checks": [
+          {
+            "epoch": 1,
+            "ms": 2.7647979259490967,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 2,
+            "ms": 1.8523190021514893,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 3,
+            "ms": 1.8454389572143555,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 4,
+            "ms": 1.6963180303573608,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 5,
+            "ms": 1.8567999601364136,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 6,
+            "ms": 1.7116789817810059,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 7,
+            "ms": 1.7198400497436523,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 8,
+            "ms": 1.7043180465698242,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 9,
+            "ms": 1.8523190021514893,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 10,
+            "ms": 2.079838991165161,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 11,
+            "ms": 1.7227200269699097,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 12,
+            "ms": 1.7022379636764526,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 13,
+            "ms": 1.8721599578857422,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 14,
+            "ms": 1.9012800455093384,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 15,
+            "ms": 1.7155189514160156,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 16,
+            "ms": 1.7587180137634277,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 17,
+            "ms": 1.7339199781417847,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 18,
+            "ms": 1.7136000394821167,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 19,
+            "ms": 1.6937600374221802,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 20,
+            "ms": 1.7163180112838745,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 21,
+            "ms": 1.7119990587234497,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 22,
+            "ms": 1.7262389659881592,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 23,
+            "ms": 1.7145589590072632,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          },
+          {
+            "epoch": 24,
+            "ms": 1.7067179679870605,
+            "different_bytes": 0,
+            "device_error": 0,
+            "counts_equal": true,
+            "used": 240
+          }
+        ]
+      }
+    ],
+    "warmup": 8,
+    "measured": 16
+  }
+}

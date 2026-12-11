@@ -3,3 +3,15 @@ kernel/*.hpp -text
 kernel/*.h -text
 *.py text eol=lf
 kernel/Makefile text eol=lf
+
+# Keep the tested S4b source bytes, including inherited spacing.
+s4b-ep8/kernel/*.hip -text whitespace=-blank-at-eol,-blank-at-eof
+s4b-ep8/kernel/*.hpp -text whitespace=-blank-at-eol,-blank-at-eof
+s4b-ep8/kernel/*.h -text whitespace=-blank-at-eol,-blank-at-eof
+s4b-ep8/*.sh text eol=lf
+s4b-ep8/kernel/*.sh text eol=lf
+s4b-ep8/**/*.json text eol=lf
+# Benchmark payloads are browsable JSON and too large for a useful textual diff.
+s4b-ep8/case-index.json -diff
+s4b-ep8/replay-baseline.json -diff
+s4b-ep8/replay-sif-smoke.json -diff

@@ -1,0 +1,11 @@
+{
+  "production_hsaco": "58cb7e9a5c08cf40e3785e1734bac9a2b8ad92ede9d6aad3327c8affd06ff873",
+  "rebuilt_hsaco": "58cb7e9a5c08cf40e3785e1734bac9a2b8ad92ede9d6aad3327c8affd06ff873",
+  "rebuilt_library_sha256": "8d21765092769bba60c30e15e413e1916688715d9d5f13b2da3a4ea9e93a2a30",
+  "source_sha256": {
+    "mega.hip": "605b4552a6eaddd26e09da4fe85764cd5b2274103f8cd0b7ee4ec3fff0b80720",
+    "tiles.hpp": "adda039e37d4a3fae144b618ac59f7d369b9613e1af39a70b62a3a58659e1eb9",
+    "shared_expert.hpp": "6d0dd5664228db53e9e8e488742256f03ddd6e7253af4d2433a0c8417ed05fa6",
+    "w4a8_intrinsics.h": "aa7d5df74b130becc87e5536778dd6a10e27ca3828d2a08f4565c957f615b481"
+  }
+}

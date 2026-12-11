@@ -1,0 +1,3395 @@
+{
+  "single-4k": {
+    "samples": {
+      "single-4k/call-0000-L10": {
+        "key": "single-4k/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "rank_padded": [
+          3200,
+          2880,
+          3840,
+          3776,
+          3840,
+          2624,
+          3712,
+          5376
+        ],
+        "rank_valid_routes": [
+          3158,
+          2802,
+          3726,
+          3662,
+          3076,
+          1536,
+          2426,
+          4190
+        ],
+        "depths": [
+          4096
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 4.853117942810059,
+          "smallest": 4.0063982009887695,
+          "largest": 5.734716892242432,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 1.6625590324401855,
+          "smallest": 1.4664000272750854,
+          "largest": 1.6883200407028198,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 3.386717915534973,
+          "smallest": 2.343839168548584,
+          "largest": 4.046396851539612,
+          "samples": 3
+        },
+        "replay_ms": 1.990478515625,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -58.98557300520765
+      },
+      "single-4k/call-0000-L01": {
+        "key": "single-4k/call-0000-L01",
+        "layer": 1,
+        "rank_tokens": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "rank_padded": [
+          3136,
+          3712,
+          4736,
+          5440,
+          5056,
+          5184,
+          5248,
+          5312
+        ],
+        "rank_valid_routes": [
+          3037,
+          3115,
+          2813,
+          3212,
+          3039,
+          3149,
+          3064,
+          3147
+        ],
+        "depths": [
+          4096
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 4.759517192840576,
+          "smallest": 3.9363179206848145,
+          "largest": 4.871838092803955,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 1.775199055671692,
+          "smallest": 1.7523189783096313,
+          "largest": 1.9452790021896362,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 2.926559090614319,
+          "smallest": 2.1611188650131226,
+          "largest": 3.007198214530945,
+          "samples": 3
+        },
+        "replay_ms": 2.0804795026779175,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -56.288013712663044
+      },
+      "single-4k/call-0000-L19": {
+        "key": "single-4k/call-0000-L19",
+        "layer": 19,
+        "rank_tokens": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "rank_padded": [
+          3136,
+          4672,
+          4608,
+          3904,
+          4608,
+          4864,
+          4480,
+          4480
+        ],
+        "rank_valid_routes": [
+          3040,
+          3237,
+          3205,
+          2587,
+          3274,
+          3367,
+          2986,
+          2880
+        ],
+        "depths": [
+          4096
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 5.03551721572876,
+          "smallest": 3.8167970180511475,
+          "largest": 5.662236213684082,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 1.4996789693832397,
+          "smallest": 1.4947190284729004,
+          "largest": 1.8299189805984497,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 3.53583824634552,
+          "smallest": 1.9868780374526978,
+          "largest": 4.167517185211182,
+          "samples": 3
+        },
+        "replay_ms": 1.7797589898109436,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -64.65588511440785
+      }
+    },
+    "calls_rank0": 21,
+    "service_megamoe_sum_ms": {
+      "median": 114.06041431427002,
+      "smallest": 89.07323217391968,
+      "largest": 128.29352188110352,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      398.5085771419108
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "single-32k": {
+    "samples": {
+      "single-32k/call-0000-L10": {
+        "key": "single-32k/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25280,
+          28224,
+          29568,
+          27200,
+          21376,
+          19264,
+          26048,
+          24128
+        ],
+        "rank_valid_routes": [
+          25263,
+          28174,
+          29533,
+          27113,
+          20359,
+          18273,
+          24792,
+          23101
+        ],
+        "depths": [
+          32768
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.587835788726807,
+          "smallest": 7.495835781097412,
+          "largest": 7.665276050567627,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.879515171051025,
+          "smallest": 6.866555213928223,
+          "largest": 6.933916091918945,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.721280574798584,
+          "smallest": 0.6163206100463867,
+          "largest": 0.7313599586486816,
+          "samples": 3
+        },
+        "replay_ms": 7.660794973373413,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 0.9615282496624689
+      },
+      "single-32k/call-0000-L01": {
+        "key": "single-32k/call-0000-L01",
+        "layer": 1,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          24448,
+          26560,
+          25088,
+          27072,
+          26944,
+          26176,
+          26176,
+          26752
+        ],
+        "rank_valid_routes": [
+          24393,
+          24896,
+          23300,
+          25196,
+          25109,
+          24342,
+          24465,
+          24907
+        ],
+        "depths": [
+          32768
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.387515068054199,
+          "smallest": 7.386555194854736,
+          "largest": 7.451194763183594,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.96895694732666,
+          "smallest": 6.872955799102783,
+          "largest": 7.182076930999756,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.4822378158569336,
+          "smallest": 0.20543813705444336,
+          "largest": 0.5135993957519531,
+          "samples": 3
+        },
+        "replay_ms": 7.393917560577393,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 0.08666638868704002
+      },
+      "single-32k/call-0000-L19": {
+        "key": "single-32k/call-0000-L19",
+        "layer": 19,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          24960,
+          28992,
+          24384,
+          24064,
+          26176,
+          27136,
+          25472,
+          25408
+        ],
+        "rank_valid_routes": [
+          24787,
+          27602,
+          22992,
+          22669,
+          24782,
+          25804,
+          24107,
+          23865
+        ],
+        "depths": [
+          32768
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.531355857849121,
+          "smallest": 7.500955104827881,
+          "largest": 7.550876140594482,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 7.030395984649658,
+          "smallest": 7.000955104827881,
+          "largest": 7.0545549392700195,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.4963212013244629,
+          "smallest": 0.47055912017822266,
+          "largest": 0.5304007530212402,
+          "samples": 3
+        },
+        "replay_ms": 7.567115068435669,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 0.4748044211625002
+      }
+    },
+    "calls_rank0": 21,
+    "service_megamoe_sum_ms": {
+      "median": 165.19526481628418,
+      "smallest": 165.0986304283142,
+      "largest": 165.99670791625977,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      475.1025540754199
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "regression-130000": {
+    "samples": {
+      "regression-130000/call-0000-L10": {
+        "key": "regression-130000/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25280,
+          28160,
+          28224,
+          25600,
+          23936,
+          19392,
+          25472,
+          24640
+        ],
+        "rank_valid_routes": [
+          25224,
+          28118,
+          28196,
+          25569,
+          23153,
+          18340,
+          24398,
+          23610
+        ],
+        "depths": [
+          32768
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.393435955047607,
+          "smallest": 7.315676212310791,
+          "largest": 7.470396041870117,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.761115074157715,
+          "smallest": 6.607995986938477,
+          "largest": 6.868474960327148,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.6323208808898926,
+          "smallest": 0.6019210815429688,
+          "largest": 0.7076802253723145,
+          "samples": 3
+        },
+        "replay_ms": 7.36207389831543,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -0.4241878461227033
+      },
+      "regression-130000/call-0001-L10": {
+        "key": "regression-130000/call-0001-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25280,
+          27584,
+          26112,
+          23168,
+          25280,
+          23168,
+          26816,
+          22400
+        ],
+        "rank_valid_routes": [
+          25202,
+          27479,
+          26046,
+          23024,
+          24719,
+          22460,
+          26229,
+          21449
+        ],
+        "depths": [
+          65536
+        ],
+        "prefixes": [
+          32768
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.26831579208374,
+          "smallest": 7.120475769042969,
+          "largest": 7.366876125335693,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.859515190124512,
+          "smallest": 6.671195030212402,
+          "largest": 6.886876106262207,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.4492807388305664,
+          "smallest": 0.3814396858215332,
+          "largest": 0.5073609352111816,
+          "samples": 3
+        },
+        "replay_ms": 7.245194435119629,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -0.31811161795273213
+      },
+      "regression-130000/call-0003-L10": {
+        "key": "regression-130000/call-0003-L10",
+        "layer": 10,
+        "rank_tokens": [
+          3962,
+          3962,
+          3962,
+          3962,
+          3962,
+          3962,
+          3962,
+          3962
+        ],
+        "rank_padded": [
+          24448,
+          24384,
+          25664,
+          20032,
+          25472,
+          24832,
+          25408,
+          23808
+        ],
+        "rank_valid_routes": [
+          24370,
+          24347,
+          25608,
+          19952,
+          24914,
+          24033,
+          24352,
+          22600
+        ],
+        "depths": [
+          130000
+        ],
+        "prefixes": [
+          98304
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.0326361656188965,
+          "smallest": 7.015038967132568,
+          "largest": 7.062236785888672,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.650396823883057,
+          "smallest": 6.647356986999512,
+          "largest": 6.75263786315918,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.3646421432495117,
+          "smallest": 0.3095989227294922,
+          "largest": 0.38527917861938477,
+          "samples": 3
+        },
+        "replay_ms": 7.012314796447754,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -0.288958061992306
+      }
+    },
+    "calls_rank0": 81,
+    "service_megamoe_sum_ms": {
+      "median": 598.478241443634,
+      "smallest": 598.4131321907043,
+      "largest": 598.8571109771729,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      1640.8068402670324
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "regression-260000": {
+    "samples": {
+      "regression-260000/call-0000-L10": {
+        "key": "regression-260000/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25344,
+          27712,
+          28480,
+          26944,
+          23168,
+          18560,
+          24000,
+          25856
+        ],
+        "rank_valid_routes": [
+          25260,
+          27637,
+          28374,
+          26848,
+          22418,
+          17636,
+          23465,
+          24970
+        ],
+        "depths": [
+          32768
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.459035873413086,
+          "smallest": 7.415676116943359,
+          "largest": 7.560795783996582,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.780954837799072,
+          "smallest": 6.763035774230957,
+          "largest": 6.828474998474121,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.6780810356140137,
+          "smallest": 0.6526403427124023,
+          "largest": 0.7323207855224609,
+          "samples": 3
+        },
+        "replay_ms": 7.467915058135986,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 0.11903930847885213
+      },
+      "regression-260000/call-0003-L10": {
+        "key": "regression-260000/call-0003-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25216,
+          24896,
+          26368,
+          22208,
+          24960,
+          25152,
+          25216,
+          25664
+        ],
+        "rank_valid_routes": [
+          25211,
+          24840,
+          26338,
+          22170,
+          24348,
+          24628,
+          24543,
+          24530
+        ],
+        "depths": [
+          131072
+        ],
+        "prefixes": [
+          98304
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.221277236938477,
+          "smallest": 7.123355865478516,
+          "largest": 7.225916862487793,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.8345561027526855,
+          "smallest": 6.695035934448242,
+          "largest": 6.849757194519043,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.386721134185791,
+          "smallest": 0.37615966796875,
+          "largest": 0.42831993103027344,
+          "samples": 3
+        },
+        "replay_ms": 7.17439603805542,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -0.6492092374358438
+      },
+      "regression-260000/call-0007-L10": {
+        "key": "regression-260000/call-0007-L10",
+        "layer": 10,
+        "rank_tokens": [
+          3828,
+          3828,
+          3828,
+          3828,
+          3828,
+          3828,
+          3828,
+          3828
+        ],
+        "rank_padded": [
+          23552,
+          23424,
+          23552,
+          21440,
+          22528,
+          24064,
+          22592,
+          26496
+        ],
+        "rank_valid_routes": [
+          23520,
+          23366,
+          23534,
+          21361,
+          21769,
+          23311,
+          21578,
+          25305
+        ],
+        "depths": [
+          260000
+        ],
+        "prefixes": [
+          229376
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.077756881713867,
+          "smallest": 7.047996997833252,
+          "largest": 7.1777567863464355,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.630556106567383,
+          "smallest": 6.517117023468018,
+          "largest": 6.635515213012695,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.5422415733337402,
+          "smallest": 0.41744089126586914,
+          "largest": 0.5606398582458496,
+          "samples": 3
+        },
+        "replay_ms": 7.146637201309204,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 0.9731942018706086
+      }
+    },
+    "calls_rank0": 161,
+    "service_megamoe_sum_ms": {
+      "median": 1181.4259009361267,
+      "smallest": 1180.8756799697876,
+      "largest": 1185.1454348564148,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      3323.6712203361094
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "single-8k": {
+    "samples": {
+      "single-8k/call-0000-L10": {
+        "key": "single-8k/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          1024,
+          1024,
+          1024,
+          1024,
+          1024,
+          1024,
+          1024,
+          1024
+        ],
+        "rank_padded": [
+          6336,
+          6976,
+          7744,
+          7424,
+          5824,
+          4864,
+          6272,
+          8448
+        ],
+        "rank_valid_routes": [
+          6314,
+          6855,
+          7521,
+          7359,
+          5150,
+          3704,
+          5040,
+          7209
+        ],
+        "depths": [
+          8192
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 3.8239989280700684,
+          "smallest": 3.604159116744995,
+          "largest": 4.777438163757324,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 2.3691189289093018,
+          "smallest": 2.246558904647827,
+          "largest": 2.3775980472564697,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 1.4548799991607666,
+          "smallest": 1.2265610694885254,
+          "largest": 2.530879259109497,
+          "samples": 3
+        },
+        "replay_ms": 2.504238486289978,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -34.512573528522395
+      }
+    },
+    "calls_rank0": 21,
+    "service_megamoe_sum_ms": {
+      "median": 98.8447494506836,
+      "smallest": 90.44059562683105,
+      "largest": 103.91915082931519,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      417.8497646935284
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "single-16k": {
+    "samples": {
+      "single-16k/call-0000-L10": {
+        "key": "single-16k/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048,
+          2048
+        ],
+        "rank_padded": [
+          12672,
+          14016,
+          14656,
+          13824,
+          13824,
+          8512,
+          11968,
+          13056
+        ],
+        "rank_valid_routes": [
+          12630,
+          13959,
+          14530,
+          13655,
+          13078,
+          7469,
+          10776,
+          12207
+        ],
+        "depths": [
+          16384
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 4.038558006286621,
+          "smallest": 4.029277801513672,
+          "largest": 4.099997043609619,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 3.8991971015930176,
+          "smallest": 3.860959053039551,
+          "largest": 3.900796890258789,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.1775989532470703,
+          "smallest": 0.1284809112548828,
+          "largest": 0.20079994201660156,
+          "samples": 3
+        },
+        "replay_ms": 4.209996938705444,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 4.245053114303499
+      }
+    },
+    "calls_rank0": 21,
+    "service_megamoe_sum_ms": {
+      "median": 96.07290172576904,
+      "smallest": 95.30027055740356,
+      "largest": 97.5002670288086,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      420.69050716236234
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "single-64k": {
+    "samples": {
+      "single-64k/call-0000-L10": {
+        "key": "single-64k/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25472,
+          28032,
+          30848,
+          26112,
+          20544,
+          20352,
+          25024,
+          24704
+        ],
+        "rank_valid_routes": [
+          25279,
+          27963,
+          30730,
+          25954,
+          19688,
+          19214,
+          24078,
+          23702
+        ],
+        "depths": [
+          32768
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 8.074396133422852,
+          "smallest": 7.945436000823975,
+          "largest": 8.091196060180664,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 7.3462347984313965,
+          "smallest": 7.342555046081543,
+          "largest": 7.458555221557617,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.6326408386230469,
+          "smallest": 0.5992012023925781,
+          "largest": 0.7318410873413086,
+          "samples": 3
+        },
+        "replay_ms": 8.140553951263428,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 0.8193531348644756
+      },
+      "single-64k/call-0001-L10": {
+        "key": "single-64k/call-0001-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25280,
+          27136,
+          29568,
+          22272,
+          22016,
+          24960,
+          26560,
+          22528
+        ],
+        "rank_valid_routes": [
+          25252,
+          27103,
+          29516,
+          22251,
+          21408,
+          24119,
+          25492,
+          21467
+        ],
+        "depths": [
+          65536
+        ],
+        "prefixes": [
+          32768
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.588796138763428,
+          "smallest": 7.556635856628418,
+          "largest": 7.599034786224365,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.8681559562683105,
+          "smallest": 6.852634906768799,
+          "largest": 6.904314994812012,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.7206401824951172,
+          "smallest": 0.6523208618164062,
+          "largest": 0.7463998794555664,
+          "samples": 3
+        },
+        "replay_ms": 7.576555013656616,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -0.1613052305395879
+      }
+    },
+    "calls_rank0": 41,
+    "service_megamoe_sum_ms": {
+      "median": 312.36910676956177,
+      "smallest": 311.76127767562866,
+      "largest": 312.7571053504944,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      853.5531996749341
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "single-128k": {
+    "samples": {
+      "single-128k/call-0000-L10": {
+        "key": "single-128k/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25344,
+          27520,
+          29056,
+          25600,
+          22976,
+          20160,
+          24448,
+          25728
+        ],
+        "rank_valid_routes": [
+          25266,
+          27455,
+          28974,
+          25484,
+          22336,
+          19134,
+          23526,
+          24433
+        ],
+        "depths": [
+          32768
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.593276023864746,
+          "smallest": 7.451035976409912,
+          "largest": 7.637275218963623,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.8614349365234375,
+          "smallest": 6.733595848083496,
+          "largest": 6.900155067443848,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.7318410873413086,
+          "smallest": 0.717440128326416,
+          "largest": 0.7371201515197754,
+          "samples": 3
+        },
+        "replay_ms": 7.55231499671936,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -0.5394381425968264
+      },
+      "single-128k/call-0001-L10": {
+        "key": "single-128k/call-0001-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25280,
+          26880,
+          27008,
+          22528,
+          23296,
+          24832,
+          25792,
+          23872
+        ],
+        "rank_valid_routes": [
+          25219,
+          26808,
+          26971,
+          22478,
+          22764,
+          24094,
+          25221,
+          23053
+        ],
+        "depths": [
+          65536
+        ],
+        "prefixes": [
+          32768
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.047835826873779,
+          "smallest": 6.999197006225586,
+          "largest": 7.060636043548584,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.401434898376465,
+          "smallest": 6.350235939025879,
+          "largest": 6.455834865570068,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.6464009284973145,
+          "smallest": 0.5433621406555176,
+          "largest": 0.7104001045227051,
+          "samples": 3
+        },
+        "replay_ms": 7.095514535903931,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 0.6765014140702519
+      },
+      "single-128k/call-0003-L10": {
+        "key": "single-128k/call-0003-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25216,
+          25024,
+          27200,
+          20480,
+          24896,
+          26304,
+          25920,
+          25088
+        ],
+        "rank_valid_routes": [
+          25198,
+          24972,
+          27108,
+          20470,
+          24289,
+          25649,
+          24808,
+          24114
+        ],
+        "depths": [
+          131072
+        ],
+        "prefixes": [
+          98304
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.221595764160156,
+          "smallest": 7.213919162750244,
+          "largest": 7.369114875793457,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.839674949645996,
+          "smallest": 6.738235950469971,
+          "largest": 6.849597930908203,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.47568321228027344,
+          "smallest": 0.3719978332519531,
+          "largest": 0.5294399261474609,
+          "samples": 3
+        },
+        "replay_ms": 7.23759388923645,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 0.22153171679437644
+      }
+    },
+    "calls_rank0": 81,
+    "service_megamoe_sum_ms": {
+      "median": 603.659818649292,
+      "smallest": 603.1963129043579,
+      "largest": 604.6726312637329,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      1649.0773879922926
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "single-256k": {
+    "samples": {
+      "single-256k/call-0000-L10": {
+        "key": "single-256k/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25280,
+          27968,
+          28864,
+          25984,
+          24704,
+          19456,
+          23744,
+          24576
+        ],
+        "rank_valid_routes": [
+          25242,
+          27876,
+          28750,
+          25884,
+          24227,
+          18405,
+          22784,
+          23440
+        ],
+        "depths": [
+          32768
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.577276229858398,
+          "smallest": 7.523036003112793,
+          "largest": 7.611676216125488,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.8614349365234375,
+          "smallest": 6.775835037231445,
+          "largest": 6.875035762786865,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.736640453338623,
+          "smallest": 0.7158412933349609,
+          "largest": 0.7472009658813477,
+          "samples": 3
+        },
+        "replay_ms": 7.560873985290527,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -0.21646623496762718
+      },
+      "single-256k/call-0003-L10": {
+        "key": "single-256k/call-0003-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25216,
+          25344,
+          26624,
+          21248,
+          26432,
+          24832,
+          24960,
+          25152
+        ],
+        "rank_valid_routes": [
+          25202,
+          25248,
+          26538,
+          21203,
+          25764,
+          24316,
+          24225,
+          24112
+        ],
+        "depths": [
+          131072
+        ],
+        "prefixes": [
+          98304
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.162715911865234,
+          "smallest": 7.083034992218018,
+          "largest": 7.176957130432129,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.8310370445251465,
+          "smallest": 6.7527971267700195,
+          "largest": 6.940638065338135,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.2519979476928711,
+          "smallest": 0.23631906509399414,
+          "largest": 0.40991878509521484,
+          "samples": 3
+        },
+        "replay_ms": 7.175834894180298,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 0.18315653554445976
+      },
+      "single-256k/call-0007-L10": {
+        "key": "single-256k/call-0007-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25280,
+          24704,
+          25024,
+          22016,
+          24832,
+          25856,
+          24128,
+          28480
+        ],
+        "rank_valid_routes": [
+          25188,
+          24613,
+          24951,
+          21890,
+          24268,
+          25227,
+          23169,
+          27302
+        ],
+        "depths": [
+          262144
+        ],
+        "prefixes": [
+          229376
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.523035049438477,
+          "smallest": 7.4590349197387695,
+          "largest": 7.691515922546387,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 7.370234966278076,
+          "smallest": 7.07743501663208,
+          "largest": 7.453754901885986,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.32128095626831055,
+          "smallest": 0.06928014755249023,
+          "largest": 0.38159990310668945,
+          "samples": 3
+        },
+        "replay_ms": 7.489116907119751,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -0.45085716198088877
+      }
+    },
+    "calls_rank0": 161,
+    "service_megamoe_sum_ms": {
+      "median": 1190.2668619155884,
+      "smallest": 1190.0923037528992,
+      "largest": 1190.8244762420654,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      3355.9570871293545
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "single-512k": {
+    "samples": {
+      "single-512k/call-0000-L10": {
+        "key": "single-512k/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25280,
+          28352,
+          27584,
+          27584,
+          23744,
+          18880,
+          23168,
+          25984
+        ],
+        "rank_valid_routes": [
+          25241,
+          28334,
+          27479,
+          27487,
+          23156,
+          17777,
+          22147,
+          24987
+        ],
+        "depths": [
+          32768
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.268956184387207,
+          "smallest": 7.256795883178711,
+          "largest": 7.295996189117432,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.608634948730469,
+          "smallest": 6.572315216064453,
+          "largest": 6.668476104736328,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.6844806671142578,
+          "smallest": 0.6004800796508789,
+          "largest": 0.6873612403869629,
+          "samples": 3
+        },
+        "replay_ms": 7.389275074005127,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 1.655243016546848
+      },
+      "single-512k/call-0007-L10": {
+        "key": "single-512k/call-0007-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25216,
+          25472,
+          24320,
+          24768,
+          23936,
+          25984,
+          21760,
+          28736
+        ],
+        "rank_valid_routes": [
+          25185,
+          25401,
+          24240,
+          24650,
+          23239,
+          25233,
+          21065,
+          27595
+        ],
+        "depths": [
+          262144
+        ],
+        "prefixes": [
+          229376
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.480796813964844,
+          "smallest": 7.471837997436523,
+          "largest": 7.487358093261719,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 7.329115867614746,
+          "smallest": 7.182236194610596,
+          "largest": 7.349435806274414,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.15168094635009766,
+          "smallest": 0.1379222869873047,
+          "largest": 0.28960180282592773,
+          "samples": 3
+        },
+        "replay_ms": 7.555836915969849,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 1.0031030633651739
+      },
+      "single-512k/call-0015-L10": {
+        "key": "single-512k/call-0015-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25152,
+          24000,
+          22592,
+          23424,
+          24640,
+          26752,
+          21952,
+          32000
+        ],
+        "rank_valid_routes": [
+          25145,
+          23933,
+          22478,
+          23369,
+          23785,
+          25923,
+          20967,
+          31008
+        ],
+        "depths": [
+          524288
+        ],
+        "prefixes": [
+          491520
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 8.071996688842773,
+          "smallest": 8.033275604248047,
+          "largest": 8.088796615600586,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 7.724794864654541,
+          "smallest": 7.5900750160217285,
+          "largest": 7.763996124267578,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.30848073959350586,
+          "smallest": 0.3080005645751953,
+          "largest": 0.4987215995788574,
+          "samples": 3
+        },
+        "replay_ms": 8.115196228027344,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 0.5351778605692692
+      }
+    },
+    "calls_rank0": 321,
+    "service_megamoe_sum_ms": {
+      "median": 2386.844326019287,
+      "smallest": 2386.3886613845825,
+      "largest": 2386.962230682373,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      7302.196870092303
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "odd-4099": {
+    "samples": {
+      "odd-4099/call-0000-L10": {
+        "key": "odd-4099/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          513,
+          513,
+          513,
+          513,
+          513,
+          513,
+          513,
+          513
+        ],
+        "rank_padded": [
+          3328,
+          3072,
+          3648,
+          3712,
+          3712,
+          2624,
+          3712,
+          5312
+        ],
+        "rank_valid_routes": [
+          3190,
+          2940,
+          3616,
+          3536,
+          3043,
+          1658,
+          2519,
+          4122
+        ],
+        "depths": [
+          4099
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 5.162076950073242,
+          "smallest": 4.886077880859375,
+          "largest": 5.733598232269287,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 1.6905590295791626,
+          "smallest": 1.6801589727401733,
+          "largest": 1.7131190299987793,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 3.448957920074463,
+          "smallest": 3.1955188512802124,
+          "largest": 4.053439259529114,
+          "samples": 3
+        },
+        "replay_ms": 2.0201590061187744,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -60.86538372718153
+      }
+    },
+    "calls_rank0": 21,
+    "service_megamoe_sum_ms": {
+      "median": 121.04617547988892,
+      "smallest": 112.42489457130432,
+      "largest": 124.95129466056824,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      400.5445558577776
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "odd-32769": {
+    "samples": {
+      "odd-32769/call-0000-L10": {
+        "key": "odd-32769/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25280,
+          28288,
+          30144,
+          25344,
+          23680,
+          19648,
+          25152,
+          24064
+        ],
+        "rank_valid_routes": [
+          25273,
+          28237,
+          29887,
+          25312,
+          22595,
+          18509,
+          23756,
+          23039
+        ],
+        "depths": [
+          32768
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.797756195068359,
+          "smallest": 7.7769551277160645,
+          "largest": 7.824316024780273,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 7.114874839782715,
+          "smallest": 7.103515148162842,
+          "largest": 7.186395168304443,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.6620802879333496,
+          "smallest": 0.6379208564758301,
+          "largest": 0.6942410469055176,
+          "samples": 3
+        },
+        "replay_ms": 7.938634157180786,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 1.8066474327771864
+      },
+      "odd-32769/call-0001-L10": {
+        "key": "odd-32769/call-0001-L10",
+        "layer": 10,
+        "rank_tokens": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "rank_padded": [
+          384,
+          0,
+          64,
+          0,
+          0,
+          128,
+          128,
+          64
+        ],
+        "rank_valid_routes": [
+          336,
+          0,
+          8,
+          0,
+          0,
+          16,
+          16,
+          8
+        ],
+        "depths": [
+          32769
+        ],
+        "prefixes": [
+          32768
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 5.005436897277832,
+          "smallest": 4.801918983459473,
+          "largest": 5.661436080932617,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 0.5212799906730652,
+          "smallest": 0.5192000269889832,
+          "largest": 0.8108800053596497,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 4.486236870288849,
+          "smallest": 4.2806389927864075,
+          "largest": 4.8505560755729675,
+          "samples": 3
+        },
+        "replay_ms": 0.7316800057888031,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -85.38229487646281
+      }
+    },
+    "calls_rank0": 42,
+    "service_megamoe_sum_ms": {
+      "median": 258.69458812475204,
+      "smallest": 257.3070651292801,
+      "largest": 264.1544197797775,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      822.9103111661971
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "odd-65539": {
+    "samples": {
+      "odd-65539/call-0000-L10": {
+        "key": "odd-65539/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25344,
+          27840,
+          28864,
+          27008,
+          22720,
+          20480,
+          22720,
+          25984
+        ],
+        "rank_valid_routes": [
+          25240,
+          27772,
+          28763,
+          26943,
+          21827,
+          19627,
+          21693,
+          24743
+        ],
+        "depths": [
+          32768
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.465755939483643,
+          "smallest": 7.421115875244141,
+          "largest": 7.499516010284424,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.827675819396973,
+          "smallest": 6.759514808654785,
+          "largest": 6.87215518951416,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.6273608207702637,
+          "smallest": 0.593440055847168,
+          "largest": 0.7062411308288574,
+          "samples": 3
+        },
+        "replay_ms": 7.515275001525879,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 0.6632826259474811
+      },
+      "odd-65539/call-0001-L10": {
+        "key": "odd-65539/call-0001-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25280,
+          27008,
+          27200,
+          24576,
+          23744,
+          24704,
+          24192,
+          23680
+        ],
+        "rank_valid_routes": [
+          25219,
+          26990,
+          27164,
+          24519,
+          23024,
+          23931,
+          23041,
+          22720
+        ],
+        "depths": [
+          65536
+        ],
+        "prefixes": [
+          32768
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.11375617980957,
+          "smallest": 6.987036228179932,
+          "largest": 7.158395767211914,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.571515083312988,
+          "smallest": 6.441755771636963,
+          "largest": 6.65039587020874,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.5079998970031738,
+          "smallest": 0.41552114486694336,
+          "largest": 0.6720004081726074,
+          "samples": 3
+        },
+        "replay_ms": 7.12935471534729,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 0.2192728446610559
+      },
+      "odd-65539/call-0002-L10": {
+        "key": "odd-65539/call-0002-L10",
+        "layer": 10,
+        "rank_tokens": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "rank_padded": [
+          320,
+          0,
+          64,
+          0,
+          0,
+          128,
+          256,
+          128
+        ],
+        "rank_valid_routes": [
+          247,
+          0,
+          15,
+          0,
+          0,
+          40,
+          57,
+          25
+        ],
+        "depths": [
+          65539
+        ],
+        "prefixes": [
+          65536
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 4.7446370124816895,
+          "smallest": 2.9732789993286133,
+          "largest": 5.032957077026367,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 0.7508789896965027,
+          "smallest": 0.5479999780654907,
+          "largest": 0.7688000202178955,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 3.9937580227851868,
+          "smallest": 2.2044789791107178,
+          "largest": 4.4849570989608765,
+          "samples": 3
+        },
+        "replay_ms": 0.7503200173377991,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -84.185934237668
+      }
+    },
+    "calls_rank0": 62,
+    "service_megamoe_sum_ms": {
+      "median": 397.57672971487045,
+      "smallest": 377.0081185102463,
+      "largest": 404.2130597829819,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      1174.6500069275498
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "odd-262147": {
+    "samples": {
+      "odd-262147/call-0000-L10": {
+        "key": "odd-262147/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25408,
+          28096,
+          28672,
+          24576,
+          27712,
+          19072,
+          23808,
+          23360
+        ],
+        "rank_valid_routes": [
+          25250,
+          28037,
+          28582,
+          24471,
+          26952,
+          17942,
+          23090,
+          22284
+        ],
+        "depths": [
+          32768
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.615196228027344,
+          "smallest": 7.60127592086792,
+          "largest": 7.69535493850708,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 7.307356834411621,
+          "smallest": 7.288957118988037,
+          "largest": 7.358554840087891,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.30783939361572266,
+          "smallest": 0.2427210807800293,
+          "largest": 0.40639781951904297,
+          "samples": 3
+        },
+        "replay_ms": 7.610474109649658,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -0.062009149026343025
+      },
+      "odd-262147/call-0004-L10": {
+        "key": "odd-262147/call-0004-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25280,
+          24768,
+          25792,
+          20352,
+          27392,
+          25280,
+          25152,
+          25856
+        ],
+        "rank_valid_routes": [
+          25215,
+          24690,
+          25710,
+          20226,
+          26914,
+          24712,
+          24500,
+          24641
+        ],
+        "depths": [
+          163840
+        ],
+        "prefixes": [
+          131072
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.261435031890869,
+          "smallest": 7.146395206451416,
+          "largest": 7.261754989624023,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.970877170562744,
+          "smallest": 6.896796226501465,
+          "largest": 7.001115798950195,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.26031923294067383,
+          "smallest": 0.17551803588867188,
+          "largest": 0.3649587631225586,
+          "samples": 3
+        },
+        "replay_ms": 7.259194850921631,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -0.030850389205439033
+      },
+      "odd-262147/call-0008-L10": {
+        "key": "odd-262147/call-0008-L10",
+        "layer": 10,
+        "rank_tokens": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "rank_padded": [
+          320,
+          0,
+          64,
+          0,
+          0,
+          128,
+          192,
+          128
+        ],
+        "rank_valid_routes": [
+          252,
+          0,
+          16,
+          0,
+          0,
+          40,
+          51,
+          25
+        ],
+        "depths": [
+          262147
+        ],
+        "prefixes": [
+          262144
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 4.137757778167725,
+          "smallest": 3.7691171169281006,
+          "largest": 4.370879173278809,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 0.5235199928283691,
+          "smallest": 0.5227199792861938,
+          "largest": 0.5294399857521057,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 3.6150377988815308,
+          "smallest": 3.2455971240997314,
+          "largest": 3.841439187526703,
+          "samples": 3
+        },
+        "replay_ms": 0.7381600141525269,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -82.1603860417514
+      }
+    },
+    "calls_rank0": 182,
+    "service_megamoe_sum_ms": {
+      "median": 1275.4332188367844,
+      "smallest": 1274.1312925219536,
+      "largest": 1276.213555276394,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      3694.948783610016
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "equal-2x4k": {
+    "samples": {
+      "equal-2x4k/call-0000-L10": {
+        "key": "equal-2x4k/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          1024,
+          1024,
+          1024,
+          1024,
+          1024,
+          1024,
+          1024,
+          1024
+        ],
+        "rank_padded": [
+          6336,
+          5824,
+          7616,
+          7232,
+          7296,
+          4352,
+          6272,
+          9408
+        ],
+        "rank_valid_routes": [
+          6312,
+          5799,
+          7447,
+          7083,
+          6449,
+          3035,
+          4878,
+          8149
+        ],
+        "depths": [
+          4096,
+          4096
+        ],
+        "prefixes": [
+          0,
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 4.9291980266571045,
+          "smallest": 4.652478218078613,
+          "largest": 5.205917835235596,
+          "samples": 2
+        },
+        "service_min_rank": {
+          "median": 2.4331990480422974,
+          "smallest": 2.4188790321350098,
+          "largest": 2.447519063949585,
+          "samples": 2
+        },
+        "service_rank_spread": {
+          "median": 2.495998978614807,
+          "smallest": 2.2049591541290283,
+          "largest": 2.787038803100586,
+          "samples": 2
+        },
+        "replay_ms": 2.7243990898132324,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -44.729364187040545
+      }
+    },
+    "calls_rank0": 21,
+    "service_megamoe_sum_ms": {
+      "median": 117.69977974891663,
+      "smallest": 104.57034492492676,
+      "largest": 248.10243272781372,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      445.75421093031764,
+      420.3214063309133
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "ragged-3": {
+    "samples": {
+      "ragged-3/call-0000-L10": {
+        "key": "ragged-3/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          513,
+          513,
+          513,
+          513,
+          513,
+          513,
+          513,
+          513
+        ],
+        "rank_padded": [
+          3328,
+          3072,
+          3648,
+          3712,
+          3584,
+          2688,
+          3456,
+          5440
+        ],
+        "rank_valid_routes": [
+          3191,
+          2923,
+          3596,
+          3525,
+          3051,
+          1699,
+          2527,
+          4112
+        ],
+        "depths": [
+          4099
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 5.027038097381592,
+          "smallest": 4.97471809387207,
+          "largest": 5.341598033905029,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 1.6971189975738525,
+          "smallest": 1.6796799898147583,
+          "largest": 1.7014390230178833,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 3.3255990743637085,
+          "smallest": 3.295038104057312,
+          "largest": 3.6444790363311768,
+          "samples": 3
+        },
+        "replay_ms": 1.9955190420150757,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -60.30427851632014
+      },
+      "ragged-3/call-0001-L10": {
+        "key": "ragged-3/call-0001-L10",
+        "layer": 10,
+        "rank_tokens": [
+          3073,
+          3073,
+          3073,
+          3073,
+          3073,
+          3073,
+          3073,
+          3073
+        ],
+        "rank_padded": [
+          19136,
+          20736,
+          21760,
+          19584,
+          20736,
+          12480,
+          18880,
+          19520
+        ],
+        "rank_valid_routes": [
+          18979,
+          20679,
+          21485,
+          19262,
+          19767,
+          11459,
+          17388,
+          18485
+        ],
+        "depths": [
+          8193,
+          16385
+        ],
+        "prefixes": [
+          0,
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.386235237121582,
+          "smallest": 7.066874980926514,
+          "largest": 7.4193549156188965,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 5.59903621673584,
+          "smallest": 5.533117771148682,
+          "largest": 5.658079147338867,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 1.7612757682800293,
+          "smallest": 1.4678387641906738,
+          "largest": 1.8531174659729004,
+          "samples": 3
+        },
+        "replay_ms": 5.732156038284302,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -22.394076897581662
+      }
+    },
+    "calls_rank0": 42,
+    "service_megamoe_sum_ms": {
+      "median": 277.2876787185669,
+      "smallest": 267.7590389251709,
+      "largest": 277.80976009368896,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      776.8486030399799,
+      797.5238058716059,
+      800.9036709554493
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "mixed-4k-64k": {
+    "samples": {
+      "mixed-4k-64k/call-0000-L10": {
+        "key": "mixed-4k-64k/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "rank_padded": [
+          3200,
+          2816,
+          3840,
+          3776,
+          3904,
+          2560,
+          3712,
+          5440
+        ],
+        "rank_valid_routes": [
+          3157,
+          2775,
+          3721,
+          3672,
+          3094,
+          1512,
+          2397,
+          4248
+        ],
+        "depths": [
+          4096
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 5.746077060699463,
+          "smallest": 5.1467180252075195,
+          "largest": 6.22639799118042,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 1.7500790357589722,
+          "smallest": 1.6624000072479248,
+          "largest": 1.7937589883804321,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 3.9523180723190308,
+          "smallest": 3.4843180179595947,
+          "largest": 4.476318955421448,
+          "samples": 3
+        },
+        "replay_ms": 1.9679189920425415,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -65.75195613887243
+      },
+      "mixed-4k-64k/call-0001-L10": {
+        "key": "mixed-4k-64k/call-0001-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25280,
+          27392,
+          30976,
+          26752,
+          21568,
+          20672,
+          22784,
+          24832
+        ],
+        "rank_valid_routes": [
+          25277,
+          27284,
+          30907,
+          26665,
+          21061,
+          19639,
+          21771,
+          24004
+        ],
+        "depths": [
+          32768
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.967034816741943,
+          "smallest": 7.943036079406738,
+          "largest": 8.087355613708496,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 7.343355178833008,
+          "smallest": 7.2475152015686035,
+          "largest": 7.416154861450195,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.6712007522583008,
+          "smallest": 0.6236796379089355,
+          "largest": 0.6955208778381348,
+          "samples": 3
+        },
+        "replay_ms": 8.091514110565186,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 1.5624293942039902
+      },
+      "mixed-4k-64k/call-0002-L10": {
+        "key": "mixed-4k-64k/call-0002-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25280,
+          27072,
+          28928,
+          23488,
+          22208,
+          25088,
+          24768,
+          23616
+        ],
+        "rank_valid_routes": [
+          25231,
+          26985,
+          28886,
+          23426,
+          21574,
+          24348,
+          23664,
+          22494
+        ],
+        "depths": [
+          65536
+        ],
+        "prefixes": [
+          32768
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.691834926605225,
+          "smallest": 7.533755779266357,
+          "largest": 7.730236053466797,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 6.986394882202148,
+          "smallest": 6.866555213928223,
+          "largest": 7.022554874420166,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.6692800521850586,
+          "smallest": 0.6672005653381348,
+          "largest": 0.7438411712646484,
+          "samples": 3
+        },
+        "replay_ms": 7.555034399032593,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -1.778516165231958
+      }
+    },
+    "calls_rank0": 62,
+    "service_megamoe_sum_ms": {
+      "median": 436.5714588165283,
+      "smallest": 422.3699996471405,
+      "largest": 439.1325454711914,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      968.6656021513045,
+      1158.1342509016395
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  },
+  "mixed-4k-512k": {
+    "samples": {
+      "mixed-4k-512k/call-0000-L10": {
+        "key": "mixed-4k-512k/call-0000-L10",
+        "layer": 10,
+        "rank_tokens": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "rank_padded": [
+          3200,
+          2816,
+          3840,
+          3776,
+          3776,
+          2560,
+          3776,
+          5248
+        ],
+        "rank_valid_routes": [
+          3159,
+          2786,
+          3705,
+          3663,
+          3059,
+          1534,
+          2464,
+          4206
+        ],
+        "depths": [
+          4096
+        ],
+        "prefixes": [
+          0
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 5.536158084869385,
+          "smallest": 5.364637851715088,
+          "largest": 5.752316951751709,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 1.7259190082550049,
+          "smallest": 1.4854400157928467,
+          "largest": 2.007359027862549,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 3.74495792388916,
+          "smallest": 3.638718843460083,
+          "largest": 4.050718069076538,
+          "samples": 3
+        },
+        "replay_ms": 1.9585590362548828,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": -64.62241492691965
+      },
+      "mixed-4k-512k/call-0008-L10": {
+        "key": "mixed-4k-512k/call-0008-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25216,
+          24320,
+          24448,
+          22528,
+          25152,
+          25792,
+          24320,
+          28224
+        ],
+        "rank_valid_routes": [
+          25168,
+          24203,
+          24386,
+          22375,
+          24735,
+          24944,
+          23663,
+          27134
+        ],
+        "depths": [
+          262144
+        ],
+        "prefixes": [
+          229376
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 7.388318061828613,
+          "smallest": 7.3646368980407715,
+          "largest": 7.587516784667969,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 7.067036151885986,
+          "smallest": 6.95327615737915,
+          "largest": 7.217916011810303,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.369600772857666,
+          "smallest": 0.29760074615478516,
+          "largest": 0.4350419044494629,
+          "samples": 3
+        },
+        "replay_ms": 7.480957984924316,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 1.2538702627641785
+      },
+      "mixed-4k-512k/call-0016-L10": {
+        "key": "mixed-4k-512k/call-0016-L10",
+        "layer": 10,
+        "rank_tokens": [
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096,
+          4096
+        ],
+        "rank_padded": [
+          25216,
+          23808,
+          22592,
+          21888,
+          25728,
+          26944,
+          23104,
+          31232
+        ],
+        "rank_valid_routes": [
+          25119,
+          23744,
+          22530,
+          21854,
+          24999,
+          26256,
+          22038,
+          30068
+        ],
+        "depths": [
+          524288
+        ],
+        "prefixes": [
+          491520
+        ],
+        "raw_mode": 4,
+        "service": {
+          "median": 8.04047679901123,
+          "smallest": 7.979997158050537,
+          "largest": 8.091836929321289,
+          "samples": 3
+        },
+        "service_min_rank": {
+          "median": 7.7049560546875,
+          "smallest": 7.571994781494141,
+          "largest": 7.843677997589111,
+          "samples": 3
+        },
+        "service_rank_spread": {
+          "median": 0.33552074432373047,
+          "smallest": 0.24815893173217773,
+          "largest": 0.4080023765563965,
+          "samples": 3
+        },
+        "replay_ms": 8.134716510772705,
+        "scratch_layout": [
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents",
+          "production-view-extents"
+        ],
+        "correctness_pass": true,
+        "delta_pct": 1.1720662109623081
+      }
+    },
+    "calls_rank0": 342,
+    "service_megamoe_sum_ms": {
+      "median": 2511.777216911316,
+      "smallest": 2502.740267753601,
+      "largest": 2523.7636075019836,
+      "samples": 3
+    },
+    "ttft_member_ms": [
+      463.33291102200747,
+      7210.958456154913
+    ],
+    "service_span_clock": "GPU events on the production owner stream",
+    "max_rank_statistic": "max of eight local elapsed intervals, not absolute critical path"
+  }
+}
