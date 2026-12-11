@@ -1,97 +1,137 @@
-# MegaMoE gfx936 八卡完整融合
+# S4b MegaMoE gfx936 八卡回放
 
-[S4b MegaMoE 八卡真实输入回放](s4b-ep8/README.md)包含线上留用的 HIP 核、18 组请求的 43 个真实快照索引，以及独立运行与耗时对照。
+本分支提供 S4b 线上留用的 MegaMoE 融合核，以及基于真实 EP8 输入的独立回放。入口为 `launch_moe_direct41_epoch`，设备核为 `routed_moe_tasks_sharedconsumer05`。回放从已准备的量化激活、物理专家 ID、路由权重和共享专家输入开始，包含专家计算、卡间通信、回写与 BF16 合并。上游 MegaGate 和 FFN 准备位于这个计时边界之外。
 
-仓库保留一套 HIP C++ 完整融合实现 `full-build-c96025723567`（`routed-lds-xor-01`），用于后续独立优化。设备核在每个 rank 内用一次合作启动完成 EP 派发、W4A8 路由专家、W8A8 共享专家、跨卡回写与有序合并。该实现在路由专家的投影中使用 XOR 修改片上共享存储的寻址布局。Router、Top-K 和输入准备位于核外，输入准备仍计入完整 MoE 对照。
+## 文件结构
 
-从归档历史按最新口径筛选通过正确性检查的候选，再对四个入围实现测试同一批真实输入。以 130K 和 260K 两个 L10 窗口的完整 MoE 中位数等权平均选版。胜出源码在筛选中平均 **8.604 ms**，与第二名相差 0.099 ms。这是有限样本的实测排名，首尾块样本可用于后续检验候选的覆盖范围。
+| 路径 | 内容 |
+|---|---|
+| `s4b-ep8/kernel/` | HIP 融合核、配套头文件、`build.sh`、生产构建与重编译哈希 |
+| `s4b-ep8/run_suite.py`、`replay.py`、`replay_layout.py` | 用例编排、八 rank 进程与 IPC、工作区重建 |
+| `s4b-ep8/run_container.sh` | 从 SIF 文件启动独立回放 |
+| `s4b-ep8/case-index.json`、`fixtures.json` | 43 个真实快照的文件与校验索引、18 组固定 ID 请求定义 |
+| `s4b-ep8/capture*.py`、`standard_ttft.py` | 服务侧采集和标准请求工具 |
+| `s4b-ep8/compare.py`、`comparison.json`、`验证报告.md` | 线上与回放对照工具、逐调用数据和汇总 |
+| `s4b-ep8/replay-baseline.json`、`replay-sif-smoke.json` | 全量回放结果和直接从 SIF 启动的三次快照验证 |
+| `kernel/`、`api/`、`test/` | 仓库历史版本及其配套 ABI、示例和证据 |
+| `SHA256SUMS`、`W4A8_ORIGIN.md`、`LICENSES/` | 文件校验、源码来源和许可 |
 
-## 与线上 MoE 对照
+## SCNet 数据
 
-线上参照为 `ttft-a232ce99b6` 的 P3/F1 MoE 路径，在同一 D 节点的八卡隔离回放中复现。下表 B 用包内 Makefile 重新编译后实测。两档都通过八卡逐位检查。
-
-| 真实窗口 | 线上路径 A，ms | 完整融合 B，ms | 配对 B−A，ms | B 的单个融合核，ms | A/A 波动，ms | B 胜出组数 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 130K · 65536 · L10 | 7.787 | 8.510 | +0.733 | 8.241 | 0.059 | 0/5 |
-| 260K · 131072 · L10 | 7.861 | 8.780 | +0.919 | 8.559 | 0.065 | 0/5 |
-
-完整边界从真实 BF16 激活与 Top-K 就绪计到最终 MoE 输出可读，按八卡中最慢的 GPU event 汇总。每档一组预热与五组正式 A/A/B。配对差先按组计算，再取中位数。A/A 波动是每组两次 A 的绝对差中位数。单核列只度量 B 的设备核区间。此版本用于算子开发，服务 TTFT 需要在 SGLang 集成后另行测量。
-
-同一重编二进制还通过了 130K 和 260K 的 L20 尾块逐位校验，实测回执在 `test/evidence/verify-tails/`。
-
-## 仓库结构
-
-```text
-MegaMOE-HCU/
-├── kernel/
-│   ├── mega.hip                  # HIP 编译入口。定义 Args、routed_moe 和宿主侧启动接口
-│   ├── tiles.hpp                 # 路由专家的 W4A8 分块投影、SwiGLU、量化和 Down 直接回写
-│   ├── shared_expert.hpp         # 共享专家的 W8A8 投影、激活和中间张量布局
-│   ├── w4a8_intrinsics.h         # gfx936 加载、矩阵指令、等待和数值转换辅助代码
-│   └── Makefile                  # 用 hipcc 编译 mega.hip 及其头文件，生成 mega.so
-├── api/
-│   ├── README.md                 # SGLang EP8 接入步骤及工作区要求
-│   ├── sglang_example.py         # ctypes 参数绑定、共享权重排布和融合核启动示例
-│   └── input_prefix.py           # 核外 Triton 输入准备，量化并直写 EP 缓冲
-├── test/
-│   ├── README.md                 # 六个真实窗口、正确性检查和计时口径
-│   ├── replay.py                 # 八卡回放，对照 P3/F1，检查正确性并采集 GPU event
-│   ├── summarize.py              # 汇总各 rank 耗时、配对差和正确性结果
-│   ├── asset-archive.json        # 独立数据包的大小、SHA-256 和窗口列表
-│   ├── asset-manifest.json       # 数据包内部文件的索引与 SHA-256
-│   ├── selected-build.json       # 留用候选的源码、二进制哈希和筛选结果
-│   ├── api-example-check.json    # 共享权重排布对照和 Args 二进制结构校验
-│   └── evidence/
-│       ├── verify-release/       # 两个 L10 主对照的运行参数、逐 rank 结果和汇总
-│       └── verify-tails/         # 两个 L20 尾块的运行参数和正确性汇总
-├── README.md                     # 仓库说明、实测对照和复现命令
-├── SHA256SUMS                    # 发布文件的校验清单
-├── real-ep8-assets.tar.sha256    # 独立真实数据包的校验值
-├── W4A8_ORIGIN.md                # W4A8 代码来源和适配说明
-├── LICENSES/                     # 第三方许可文本
-├── .gitattributes                # 源文件换行与 Git 文本属性
-└── .gitignore                    # 忽略本地数据、运行结果和编译产物
-```
-
-`real-ep8-assets.tar` 约 34.41 GB，由交付方单独提供。解压得到 `assets/`，包括两档输入的首块、中块、尾块，以及服务采集输出、对应层的权重和 P3/F1 参考组件。`kernel/mega.so` 由本地编译生成，回放结果写到 `--out` 指定的目录。
-
-## 一次 MoE 调用启动几个 GPU kernel
-
-**融合主体在每个 rank 上只启动一次 `routed_moe<3>`。** EP8 一次调用中，8 个 rank 在各自的卡上各提交一次融合主体，共 8 次 GPU dispatch。每次 dispatch 包含多个协作线程块。
-
-- **编译时**，`Makefile` 只把 `mega.hip` 作为编译入口。`mega.hip` 通过 `#include` 引入专家实现，`tiles.hpp` 再引入 `w4a8_intrinsics.h`。这些文件一起编译进 `mega.so`。
-- **启动时**，宿主侧 `prepare_moe()` 查询协作启动能力和资源上限，`launch_moe()` 通过一次 `hipLaunchCooperativeKernel` 提交 `routed_moe<3>`。`gate_tile()`、`down_tile()`、`shared_projection()`、`combine()` 等设备函数在同一个 GPU 网格内执行。即便设备函数没有被内联，调用它也不会新增一次 kernel launch。
-- **核内执行时**，主体按已准备的 Top-K ID 组批，从 peer 缓冲读取激活，执行 W4A8 路由专家的 Gate/Up、SwiGLU 和 Down，直接把 Down 结果写回来源 rank。各卡发出自己的回写通知后即可执行 W8A8 共享专家，再等待其他 rank 的回写通知，最后有序加权合并并输出 BF16。`grid.sync()` 同步本卡的协作线程块，跨卡通过 peer 内存和通知信号协调。
-- **核外**，Router 和 Top-K 已经完成。真实数据回放的候选 B 每 rank 先启动一次 Triton `_produce_ep`，完成量化、物理 ID 映射并写入 EP 缓冲，随后启动一次融合主体。性能表中的「完整融合 B」计入这两段，「B 的单个融合核」只计入 `routed_moe<3>`。
-- **初始化时**，`initialize_exact_bf16_silu()` 另外启动 `populate_silu_bf16` 生成查表数据。它在 worker 初始化阶段执行，位于逐次 MoE 调用和上述计时窗口之外。
-
-## 编译并运行
-
-使用与留用版匹配的 Linux gfx936 DTK 容器，设备为同一互连域的 8 张 gfx936 DCU。实测环境使用 Torch 2.11.0、HIP 6.3.26113、SGLang 0.5.18 的 DTK 构建，以及镜像内的 `megamoe`、`lightop`、`deepgemm` 和 Triton。可以复用交付的 `sglang-ds41-gfx936-ttft-a232ce99b6.sif` 容器。编译和回放入口在容器内运行，设备与仓库目录需要可见和可写。实际版本记录在 `test/evidence/verify-release/*/run.json`。
-
-先克隆源码，然后通过项目交付方获取 `real-ep8-assets.tar`（约 34.41 GB）。该归档包含真实输入、参考权重、预期输出与 P3/F1 对照组件。把归档放在仓库根目录。进入能看到仓库目录和全部 8 张 DCU 的 DTK 容器，再执行编译和回放命令。
+真实权重、激活、期望输出和线上采集记录位于以下共享目录，需要 SCNet 读取权限。
 
 ```bash
-git clone https://github.com/liuyx19/MegaMOE-HCU.git
+DATASET_DIR='/public/home/liuyx19/scnet-ds41-oneevolve3-redeploy-20261125/fused-moe-dcu-20261209/general-prefill-v1/flashmla-general-20261211/.dcu/s4b-megamoe-replay-v2'
+IMAGE='/public/home/liuyx19/ds41/runtime/sglang_dsv41_20261112pd.sif'
+```
+
+`$DATASET_DIR/cases/` 包含各快照和按层分开的八卡权重，`$DATASET_DIR/timings/` 保存线上事件，`$DATASET_DIR/case-index.json` 是远端索引。GitHub 提供索引和报告，实际回放读取 SCNet 数据。
+
+## 拉取与测试
+
+申请同一互连域、支持 peer access 的 8 张 gfx936 DCU。使用兼容的海光 DTK 环境，Python 需要 `torch`、`numpy` 和镜像内的 `megamoe` IPC 扩展。准备足够显存容纳每 rank 权重和工作区。独立回放无需启动 SGLang。
+
+```bash
+git clone --branch dev/Megamoe-8rank --single-branch https://github.com/liuyx19/MegaMOE-HCU.git
 cd MegaMOE-HCU
+sha256sum -c SHA256SUMS
 ```
+
+进入能看到检出目录、上述 SCNet 路径和全部 8 张卡的 DTK 容器，设置 `DATASET_DIR`，然后从仓库根目录执行。
 
 ```bash
-sha256sum -c SHA256SUMS
-# 将 real-ep8-assets.tar 放到仓库根目录后校验。
-sha256sum -c real-ep8-assets.tar.sha256
-tar -xf real-ep8-assets.tar
-make -C kernel
-
-OMP_NUM_THREADS=1 python3 test/replay.py --assets assets \
-  --case 130000:65536:10 --candidate release=kernel/mega.so \
-  --groups 5 --verify-assets --out runs/130k
-
-OMP_NUM_THREADS=1 python3 test/replay.py --assets assets \
-  --case 260000:131072:10 --candidate release=kernel/mega.so \
-  --groups 5 --verify-assets --out runs/260k
+cd s4b-ep8
+bash kernel/build.sh kernel/mega.so
+python3 run_suite.py --dataset "$DATASET_DIR/cases" --index case-index.json   --library kernel/mega.so --output replay-baseline --groups single-4k single-32k
 ```
 
-从各目录的 `summary.json` 读取原生与候选中位数、配对差、胜出组数及八卡实际加载身份。进一步修改 kernel 后再次执行 `make -C kernel`，并为每次回放指定新结果目录。六个可运行窗口及正确性检查见 `test/README.md`。服务侧调用示例见 `api/README.md`。
+移除 `--groups` 并换一个输出目录即可测试全量。每个快照默认 8 次预热、16 次正式测量。核对输入文件 SHA-256、BF16 输出逐字节、专家计数、生产基线 CTA 数和设备错误位。选用新核时用 `--library` 指向新产物，结果单独写入新目录。SIF 直接运行方式见 [回放说明](s4b-ep8/README.md)。
 
-W4A8 的源码来源见 [W4A8_ORIGIN.md](W4A8_ORIGIN.md)。
+```bash
+python3 compare.py "$DATASET_DIR" replay-baseline/summary.json replay-comparison.json
+```
+
+## 覆盖矩阵与实测
+
+18 组固定 ID 请求抽取了 43 个八卡快照。长请求选首块、中间块和尾块，4k 与 32k 额外抽查第 1、10、19 层。不整齐尾块包含某些 rank 收到零专家行的情况。等长双请求和 ragged 有真实同批调用，两组长短混合按服务实际拆批保留。
+
+线上区间使用生产 owner stream 上的 GPU event，线上和回放均对每次调用取八卡本地耗时最大值，再取中位数。TTFT 独立测量。全量回放 43 个快照均通过，直接从 SIF 启动的 3 个 4k 快照也通过。独立重编译库与 S4b 生产库 SHA-256 一致。
+
+| 最大 rank 行数 | 快照数 | 回放／服务差值中位数 | 差值范围 |
+|---|---:|---:|---:|
+| 1 至 64 行 | 3 | -84.2% | -85.4% 至 -82.2% |
+| 65 至 2048 行 | 10 | -59.6% | -65.8% 至 +4.2% |
+| 2049 至 4096 行 | 30 | +0.2% | -22.4% 至 +1.8% |
+
+2049 至 4096 行的 30 个快照中有 29 个落在 ±2%。例外是 `ragged-3` 中实际合批的 8193+16385 调用，线上 7.386 ms、回放 5.732 ms。小形状与混合批次的在线同步和调度时间不可用单调乘数换算。
+
+| 请求组 | 代表快照 | 在线直接融合核调用数 | 在线调用区间累计 ms | 请求 TTFT 中位数 ms |
+|---|---:|---:|---:|---:|
+| single-4k | 3 | 21 | 114.060 | 398.509 |
+| single-32k | 3 | 21 | 165.195 | 475.103 |
+| regression-130000 | 3 | 81 | 598.478 | 1640.807 |
+| regression-260000 | 3 | 161 | 1181.426 | 3323.671 |
+| single-8k | 1 | 21 | 98.845 | 417.850 |
+| single-16k | 1 | 21 | 96.073 | 420.691 |
+| single-64k | 2 | 41 | 312.369 | 853.553 |
+| single-128k | 3 | 81 | 603.660 | 1649.077 |
+| single-256k | 3 | 161 | 1190.267 | 3355.957 |
+| single-512k | 3 | 321 | 2386.844 | 7302.197 |
+| odd-4099 | 1 | 21 | 121.046 | 400.545 |
+| odd-32769 | 2 | 42 | 258.695 | 822.910 |
+| odd-65539 | 3 | 62 | 397.577 | 1174.650 |
+| odd-262147 | 3 | 182 | 1275.433 | 3694.949 |
+| equal-2x4k | 1 | 21 | 117.700 | 445.754, 420.321 |
+| ragged-3 | 2 | 42 | 277.288 | 776.849, 797.524, 800.904 |
+| mixed-4k-64k | 3 | 62 | 436.571 | 968.666, 1158.134 |
+| mixed-4k-512k | 3 | 342 | 2511.777 | 463.333, 7210.958 |
+
+批次组的 TTFT 按成员分别列出。在线调用区间累计指每次调用八个 rank 的最大本地 elapsed 再求和，未对齐设备绝对时钟，不能作为精确关键路径占比。短组合中同一 wave 的成员可能被服务拆到不同批次。
+
+| 快照 | rank0 行数 | 在线最慢 rank ms | 在线最快 rank ms | 独立回放 ms | 相对差值 |
+|---|---:|---:|---:|---:|---:|
+| single-4k/call-0000-L10 | 512 | 4.853 | 1.663 | 1.990 | -59.0% |
+| single-4k/call-0000-L01 | 512 | 4.760 | 1.775 | 2.080 | -56.3% |
+| single-4k/call-0000-L19 | 512 | 5.036 | 1.500 | 1.780 | -64.7% |
+| single-32k/call-0000-L10 | 4096 | 7.588 | 6.880 | 7.661 | +1.0% |
+| single-32k/call-0000-L01 | 4096 | 7.388 | 6.969 | 7.394 | +0.1% |
+| single-32k/call-0000-L19 | 4096 | 7.531 | 7.030 | 7.567 | +0.5% |
+| regression-130000/call-0000-L10 | 4096 | 7.393 | 6.761 | 7.362 | -0.4% |
+| regression-130000/call-0001-L10 | 4096 | 7.268 | 6.860 | 7.245 | -0.3% |
+| regression-130000/call-0003-L10 | 3962 | 7.033 | 6.650 | 7.012 | -0.3% |
+| regression-260000/call-0000-L10 | 4096 | 7.459 | 6.781 | 7.468 | +0.1% |
+| regression-260000/call-0003-L10 | 4096 | 7.221 | 6.835 | 7.174 | -0.6% |
+| regression-260000/call-0007-L10 | 3828 | 7.078 | 6.631 | 7.147 | +1.0% |
+| single-8k/call-0000-L10 | 1024 | 3.824 | 2.369 | 2.504 | -34.5% |
+| single-16k/call-0000-L10 | 2048 | 4.039 | 3.899 | 4.210 | +4.2% |
+| single-64k/call-0000-L10 | 4096 | 8.074 | 7.346 | 8.141 | +0.8% |
+| single-64k/call-0001-L10 | 4096 | 7.589 | 6.868 | 7.577 | -0.2% |
+| single-128k/call-0000-L10 | 4096 | 7.593 | 6.861 | 7.552 | -0.5% |
+| single-128k/call-0001-L10 | 4096 | 7.048 | 6.401 | 7.096 | +0.7% |
+| single-128k/call-0003-L10 | 4096 | 7.222 | 6.840 | 7.238 | +0.2% |
+| single-256k/call-0000-L10 | 4096 | 7.577 | 6.861 | 7.561 | -0.2% |
+| single-256k/call-0003-L10 | 4096 | 7.163 | 6.831 | 7.176 | +0.2% |
+| single-256k/call-0007-L10 | 4096 | 7.523 | 7.370 | 7.489 | -0.5% |
+| single-512k/call-0000-L10 | 4096 | 7.269 | 6.609 | 7.389 | +1.7% |
+| single-512k/call-0007-L10 | 4096 | 7.481 | 7.329 | 7.556 | +1.0% |
+| single-512k/call-0015-L10 | 4096 | 8.072 | 7.725 | 8.115 | +0.5% |
+| odd-4099/call-0000-L10 | 513 | 5.162 | 1.691 | 2.020 | -60.9% |
+| odd-32769/call-0000-L10 | 4096 | 7.798 | 7.115 | 7.939 | +1.8% |
+| odd-32769/call-0001-L10 | 8 | 5.005 | 0.521 | 0.732 | -85.4% |
+| odd-65539/call-0000-L10 | 4096 | 7.466 | 6.828 | 7.515 | +0.7% |
+| odd-65539/call-0001-L10 | 4096 | 7.114 | 6.572 | 7.129 | +0.2% |
+| odd-65539/call-0002-L10 | 8 | 4.745 | 0.751 | 0.750 | -84.2% |
+| odd-262147/call-0000-L10 | 4096 | 7.615 | 7.307 | 7.610 | -0.1% |
+| odd-262147/call-0004-L10 | 4096 | 7.261 | 6.971 | 7.259 | -0.0% |
+| odd-262147/call-0008-L10 | 8 | 4.138 | 0.524 | 0.738 | -82.2% |
+| equal-2x4k/call-0000-L10 | 1024 | 4.929 | 2.433 | 2.724 | -44.7% |
+| ragged-3/call-0000-L10 | 513 | 5.027 | 1.697 | 1.996 | -60.3% |
+| ragged-3/call-0001-L10 | 3073 | 7.386 | 5.599 | 5.732 | -22.4% |
+| mixed-4k-64k/call-0000-L10 | 512 | 5.746 | 1.750 | 1.968 | -65.8% |
+| mixed-4k-64k/call-0001-L10 | 4096 | 7.967 | 7.343 | 8.092 | +1.6% |
+| mixed-4k-64k/call-0002-L10 | 4096 | 7.692 | 6.986 | 7.555 | -1.8% |
+| mixed-4k-512k/call-0000-L10 | 512 | 5.536 | 1.726 | 1.959 | -64.6% |
+| mixed-4k-512k/call-0008-L10 | 4096 | 7.388 | 7.067 | 7.481 | +1.3% |
+| mixed-4k-512k/call-0016-L10 | 4096 | 8.040 | 7.705 | 8.135 | +1.2% |
+
+长请求的大块可用于筛选 kernel 候选。短输入和极小尾块的在线耗时还受到达节奏和流依赖影响，回放收益需要通过 S4b 端到端测试确认。

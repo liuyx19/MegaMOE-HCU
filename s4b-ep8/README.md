@@ -31,7 +31,7 @@ bash run_container.sh "$IMAGE" "$SHARED_ROOT" "$REPO_RELATIVE_PATH" replay-basel
 
 `IMAGE` 是 DTK 镜像文件，`SHARED_ROOT` 是可挂载的共享实验目录，`REPO_RELATIVE_PATH` 是仓库相对该目录的路径。去掉 `--groups` 即覆盖完整集合。
 
-数据根目录和镜像可按 [配置示例](dataset-location.example.json) 设置。独立启动入口会按需挂载宿主海光驱动目录，并在镜像内设置 DTK 动态库搜索路径。若驱动装在其他位置，设置 `HYHAL_ROOT` 指向安装目录。
+已验证的真实数据和镜像绝对路径见 [仓库首页的 SCNet 数据](../README.md#scnet-数据)。自行部署时可参考 [配置示例](dataset-location.example.json)。独立启动入口会按需挂载宿主海光驱动目录，并在镜像内设置 DTK 动态库搜索路径。若驱动装在其他位置，设置 `HYHAL_ROOT` 指向安装目录。
 
 如需中途结束回放，在输出目录创建空文件 `stop-after-current`。程序会等当前快照的八卡通信资源全部释放，在下一个快照前退出。移除该文件后用相同的输出目录运行，已完成快照会被跳过。
 
