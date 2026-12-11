@@ -1,6 +1,6 @@
-# S4b MegaMoE gfx936 八卡回放
+# MegaMoE gfx936 八卡回放
 
-本分支提供 S4b 线上留用的 MegaMoE 融合核，以及基于真实 EP8 输入的独立回放。入口为 `launch_moe_direct41_epoch`，设备核为 `routed_moe_tasks_sharedconsumer05`。回放从已准备的量化激活、物理专家 ID、路由权重和共享专家输入开始，包含专家计算、卡间通信、回写与 BF16 合并。上游 MegaGate 和 FFN 准备位于这个计时边界之外。
+本分支提供 线上留用的 MegaMoE 融合核，以及基于真实 EP8 输入的独立回放。入口为 `launch_moe_direct41_epoch`，设备核为 `routed_moe_tasks_sharedconsumer05`。回放从已准备的量化激活、物理专家 ID、路由权重和共享专家输入开始，包含专家计算、卡间通信、回写与 BF16 合并。上游 MegaGate 和 FFN 准备位于这个计时边界之外。
 
 ## 文件结构
 
@@ -23,6 +23,11 @@
 ```bash
 DATASET_DIR='/public/home/liuyx19/scnet-ds41-oneevolve3-redeploy-20261125/fused-moe-dcu-20261209/general-prefill-v1/flashmla-general-20261211/.dcu/s4b-megamoe-replay-v2'
 IMAGE='/public/home/liuyx19/ds41/runtime/sglang_dsv41_20261112pd.sif'
+```
+实际执行不需要sglang镜像，dataset文件夹通过scnet快传获取
+
+```
+rayfile-c -a zzefile.scnet.cn -P 65012 -u liuyx19 -w 5306a83256bGl1eXgxOQ==_f626fbdaddff9c9a -no-meta -symbolic-links follow -retry 10 -retrytimeout 30 -o download -s '/scnet-ds41-oneevolve3-redeploy-20261125/fused-moe-dcu-20261209/general-prefill-v1/flashmla-general-20261211/.dcu/s4b-megamoe-replay-v2' -d <请输入下载目标全路径并替换尖括号及本内容> 
 ```
 
 `$DATASET_DIR/cases/` 包含各快照和按层分开的八卡权重，`$DATASET_DIR/timings/` 保存线上事件，`$DATASET_DIR/case-index.json` 是远端索引。GitHub 提供索引和报告，实际回放读取 SCNet 数据。
